@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Scripture & Patristics Library"
+version = "1.0.0"
+id = "artifacts/scripture-library"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24188
+
+[services.development]
+run = "pnpm --filter @workspace/scripture-library run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/scripture-library", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/scripture-library/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24188"
+BASE_PATH = "/"

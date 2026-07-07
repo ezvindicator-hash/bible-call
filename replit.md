@@ -1,44 +1,50 @@
-# [Project name]
+# Scripture & Patristics Library
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A medieval-inspired Catholic apologetics reference app displaying Bible verses and Church Father quotes organized by category, with intelligent search and dark/light themes.
 
 ## Run & Operate
 
-- `pnpm --filter @workspace/api-server run dev` — run the API server (port 5000)
+- `pnpm --filter @workspace/scripture-library run dev` — run the frontend (port assigned by workflow)
 - `pnpm run typecheck` — full typecheck across all packages
-- `pnpm run build` — typecheck + build all packages
-- `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
-- `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
-- Required env: `DATABASE_URL` — Postgres connection string
 
 ## Stack
 
 - pnpm workspaces, Node.js 24, TypeScript 5.9
-- API: Express 5
-- DB: PostgreSQL + Drizzle ORM
-- Validation: Zod (`zod/v4`), `drizzle-zod`
-- API codegen: Orval (from OpenAPI spec)
-- Build: esbuild (CJS bundle)
+- React + Vite (static frontend, no backend needed)
+- Data: static JSON at `artifacts/scripture-library/src/data/verses.json`
+- Fonts: Cinzel Decorative (headings), EB Garamond (body) via Google Fonts
+- Theme: next-themes with OS auto-detection + manual toggle
+- Search: custom client-side fuzzy search with Bible book abbreviation expansion
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- `artifacts/scripture-library/src/data/verses.json` — all Bible verses and Church Father quotes, organized by category and group
+- `artifacts/scripture-library/src/components/` — all UI components (CategoryCard, VerseRow, FatherQuote, SearchBar, ThemeToggle, OrnamentalDivider, etc.)
+- `artifacts/scripture-library/src/index.css` — CSS variables for light (parchment) and dark (scriptorium) themes
 
 ## Architecture decisions
 
-_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
+- Fully static frontend — no backend or database needed; all data lives in a JSON file
+- 49 categories organized across 10 thematic groups (Ecclesiology, Sacraments, Mariology, etc.)
+- Objection verses (isObjVerse: true) are visually marked with a distinct badge and tooltip
+- Church Father quotes rendered as styled blockquotes, visually distinct from Bible verse rows
+- Sections field (used in "Have You Been Saved?") renders as expandable sub-sections in category detail
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+A single-page app with:
+1. **Browse view** — category grid organized by thematic group, with group sidebar filter
+2. **Category detail** — verse list + Church Father quotes panel
+3. **Search** — fuzzy client-side search across category names, groups, references, and verse text; expands Bible abbreviations (Mt → Matthew, etc.)
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
+_Populate as you build._
 
 ## Gotchas
 
-_Populate as you build — sharp edges, "always run X before Y" rules._
+- ThemeToggle uses `hidden dark:block` / `block dark:hidden` — do not add conflicting scale transforms
+- `sections` field is optional (only "Have You Been Saved?" uses it); all rendering code handles its absence
 
 ## Pointers
 
