@@ -5,14 +5,38 @@
       "name": "Church",
       "group": "Ecclesiology",
       "verses": [
-        { "reference": "Mt 16:18-19", "text": "upon this rock, I will build my Church" },
-        { "reference": "Mt 18:17-18", "text": "if he refuses to listen even to the Church…" },
-        { "reference": "Mt 28:18-20", "text": "go baptize and teach all nations" },
-        { "reference": "Mk 16:15-16", "text": "go to the whole world and proclaim the gospel" },
-        { "reference": "Lk 10:16", "text": "whoever hears you, hears me; rejects you, rejects me" },
-        { "reference": "Jn 14:16, 26", "text": "The Holy Spirit will be with you always and remind you of everything" },
-        { "reference": "Jn 16:13", "text": "Spirit of truth will guide you to all truth" },
-        { "reference": "1 Tim 3:15", "text": "Church is the pillar and foundation of truth" }
+        {
+          "reference": "Mt 16:18-19",
+          "text": "upon this rock, I will build my Church"
+        },
+        {
+          "reference": "Mt 18:17-18",
+          "text": "if he refuses to listen even to the Church…"
+        },
+        {
+          "reference": "Mt 28:18-20",
+          "text": "go baptize and teach all nations"
+        },
+        {
+          "reference": "Mk 16:15-16",
+          "text": "go to the whole world and proclaim the gospel"
+        },
+        {
+          "reference": "Lk 10:16",
+          "text": "whoever hears you, hears me; rejects you, rejects me"
+        },
+        {
+          "reference": "Jn 14:16, 26",
+          "text": "The Holy Spirit will be with you always and remind you of everything"
+        },
+        {
+          "reference": "Jn 16:13",
+          "text": "Spirit of truth will guide you to all truth"
+        },
+        {
+          "reference": "1 Tim 3:15",
+          "text": "Church is the pillar and foundation of truth"
+        }
       ],
       "fatherQuotes": []
     },
@@ -21,11 +45,26 @@
       "name": "Church Is Body of Christ",
       "group": "Ecclesiology",
       "verses": [
-        { "reference": "Col 1:18", "text": "He is the head of the body, the Church" },
-        { "reference": "1 Cor 12:20-27", "text": "you are Christ's body, individually parts of it" },
-        { "reference": "Eph 5:30", "text": "we are members of His body" },
-        { "reference": "Rom 12:4-5", "text": "though many, we are one in body in Christ" },
-        { "reference": "1 Cor 6:15", "text": "don't you know your bodies are members of Christ" }
+        {
+          "reference": "Col 1:18",
+          "text": "He is the head of the body, the Church"
+        },
+        {
+          "reference": "1 Cor 12:20-27",
+          "text": "you are Christ's body, individually parts of it"
+        },
+        {
+          "reference": "Eph 5:30",
+          "text": "we are members of His body"
+        },
+        {
+          "reference": "Rom 12:4-5",
+          "text": "though many, we are one in body in Christ"
+        },
+        {
+          "reference": "1 Cor 6:15",
+          "text": "don't you know your bodies are members of Christ"
+        }
       ],
       "fatherQuotes": []
     },
@@ -34,18 +73,54 @@
       "name": "The Church Must Be One",
       "group": "Ecclesiology",
       "verses": [
-        { "reference": "Jn 10:16", "text": "there will be one fold and one shepherd" },
-        { "reference": "Eph 4:3-6", "text": "one Lord, one faith, one baptism, one God and Father" },
-        { "reference": "Rom 16:17", "text": "avoid those who create dissensions" },
-        { "reference": "1 Cor 1:10", "text": "I urge that there be no divisions among you" },
-        { "reference": "Phil 2:2", "text": "be of same mind, united in heart, thinking one thing" },
-        { "reference": "Rom 15:5", "text": "God grant you to think in harmony with one another" },
-        { "reference": "Jn 17:17-23", "text": "I pray that they may be one, as we are one" },
-        { "reference": "Jn 17:23", "text": "that they may be brought to perfection as one" },
-        { "reference": "1 Cor 12:13", "text": "in one Spirit we were baptized into one body" },
-        { "reference": "Rom 12:5", "text": "we, though many, are one body in Christ" },
-        { "reference": "Eph 4:4", "text": "one body, one Spirit, called to one hope" },
-        { "reference": "Col 3:15", "text": "the peace into which you were called in one body" }
+        {
+          "reference": "Jn 10:16",
+          "text": "there will be one fold and one shepherd"
+        },
+        {
+          "reference": "Eph 4:3-6",
+          "text": "one Lord, one faith, one baptism, one God and Father"
+        },
+        {
+          "reference": "Rom 16:17",
+          "text": "avoid those who create dissensions"
+        },
+        {
+          "reference": "1 Cor 1:10",
+          "text": "I urge that there be no divisions among you"
+        },
+        {
+          "reference": "Phil 2:2",
+          "text": "be of same mind, united in heart, thinking one thing"
+        },
+        {
+          "reference": "Rom 15:5",
+          "text": "God grant you to think in harmony with one another"
+        },
+        {
+          "reference": "Jn 17:17-23",
+          "text": "I pray that they may be one, as we are one"
+        },
+        {
+          "reference": "Jn 17:23",
+          "text": "that they may be brought to perfection as one"
+        },
+        {
+          "reference": "1 Cor 12:13",
+          "text": "in one Spirit we were baptized into one body"
+        },
+        {
+          "reference": "Rom 12:5",
+          "text": "we, though many, are one body in Christ"
+        },
+        {
+          "reference": "Eph 4:4",
+          "text": "one body, one Spirit, called to one hope"
+        },
+        {
+          "reference": "Col 3:15",
+          "text": "the peace into which you were called in one body"
+        }
       ],
       "fatherQuotes": [
         {
@@ -73,16 +148,46 @@
       "name": "Apostolic Church",
       "group": "Ecclesiology",
       "verses": [
-        { "reference": "Jn 15:16", "text": "Jesus chose special men to be His Apostles" },
-        { "reference": "Jn 20:21", "text": "as the Father has sent me, I send you" },
-        { "reference": "Lk 22:29-30", "text": "I confer a kingdom on you…" },
-        { "reference": "Mt 16:18", "text": "Jesus built the Church on Peter, the rock" },
-        { "reference": "Jn 10:16", "text": "one shepherd to shepherd Christ's sheep" },
-        { "reference": "Lk 22:32, Jn 21:17", "text": "Peter appointed to be chief shepherd" },
-        { "reference": "Eph 2:19-20", "text": "Church is built upon the foundation of apostles" },
-        { "reference": "Eph 4:11", "text": "God gave some as apostles, others as prophets" },
-        { "reference": "1 Tim 3:1, 8; 5:17", "text": "identifies roles of bishops, priests, deacons" },
-        { "reference": "Tit 1:5", "text": "commission for bishops to ordain priests" }
+        {
+          "reference": "Jn 15:16",
+          "text": "Jesus chose special men to be His Apostles"
+        },
+        {
+          "reference": "Jn 20:21",
+          "text": "as the Father has sent me, I send you"
+        },
+        {
+          "reference": "Lk 22:29-30",
+          "text": "I confer a kingdom on you…"
+        },
+        {
+          "reference": "Mt 16:18",
+          "text": "Jesus built the Church on Peter, the rock"
+        },
+        {
+          "reference": "Jn 10:16",
+          "text": "one shepherd to shepherd Christ's sheep"
+        },
+        {
+          "reference": "Lk 22:32, Jn 21:17",
+          "text": "Peter appointed to be chief shepherd"
+        },
+        {
+          "reference": "Eph 2:19-20",
+          "text": "Church is built upon the foundation of apostles"
+        },
+        {
+          "reference": "Eph 4:11",
+          "text": "God gave some as apostles, others as prophets"
+        },
+        {
+          "reference": "1 Tim 3:1, 8; 5:17",
+          "text": "identifies roles of bishops, priests, deacons"
+        },
+        {
+          "reference": "Tit 1:5",
+          "text": "commission for bishops to ordain priests"
+        }
       ],
       "fatherQuotes": []
     },
@@ -91,12 +196,30 @@
       "name": "Authoritative Church",
       "group": "Ecclesiology",
       "verses": [
-        { "reference": "Mt 28:18-20", "text": "Jesus delegates all power to Apostles" },
-        { "reference": "Jn 20:23", "text": "power to forgive sin" },
-        { "reference": "1 Cor 11:23-24", "text": "power to offer sacrifice (Eucharist)" },
-        { "reference": "Lk 10:16", "text": "power to speak with Christ's voice" },
-        { "reference": "Mt 18:18", "text": "power to legislate" },
-        { "reference": "Mt 18:17", "text": "power to discipline" }
+        {
+          "reference": "Mt 28:18-20",
+          "text": "Jesus delegates all power to Apostles"
+        },
+        {
+          "reference": "Jn 20:23",
+          "text": "power to forgive sin"
+        },
+        {
+          "reference": "1 Cor 11:23-24",
+          "text": "power to offer sacrifice (Eucharist)"
+        },
+        {
+          "reference": "Lk 10:16",
+          "text": "power to speak with Christ's voice"
+        },
+        {
+          "reference": "Mt 18:18",
+          "text": "power to legislate"
+        },
+        {
+          "reference": "Mt 18:17",
+          "text": "power to discipline"
+        }
       ],
       "fatherQuotes": [
         {
@@ -124,13 +247,34 @@
       "name": "Infallible Church",
       "group": "Ecclesiology",
       "verses": [
-        { "reference": "Jn 16:13", "text": "guided by the Holy Spirit into all truth" },
-        { "reference": "Jn 14:26", "text": "Holy Spirit to teach and remind them of everything" },
-        { "reference": "Lk 10:16", "text": "whoever hears you, hears me" },
-        { "reference": "1 Tim 3:15", "text": "Church is called 'the pillar and foundation of truth'" },
-        { "reference": "1 Jn 2:27", "text": "anointing of the Holy Spirit remains in you" },
-        { "reference": "Acts 15:28", "text": "Holy Spirit and we decided…" },
-        { "reference": "Mt 28:20", "text": "I am with you always" }
+        {
+          "reference": "Jn 16:13",
+          "text": "guided by the Holy Spirit into all truth"
+        },
+        {
+          "reference": "Jn 14:26",
+          "text": "Holy Spirit to teach and remind them of everything"
+        },
+        {
+          "reference": "Lk 10:16",
+          "text": "whoever hears you, hears me"
+        },
+        {
+          "reference": "1 Tim 3:15",
+          "text": "Church is called 'the pillar and foundation of truth'"
+        },
+        {
+          "reference": "1 Jn 2:27",
+          "text": "anointing of the Holy Spirit remains in you"
+        },
+        {
+          "reference": "Acts 15:28",
+          "text": "Holy Spirit and we decided…"
+        },
+        {
+          "reference": "Mt 28:20",
+          "text": "I am with you always"
+        }
       ],
       "fatherQuotes": [
         {
@@ -146,15 +290,42 @@
       "name": "Perpetual Church",
       "group": "Ecclesiology",
       "verses": [
-        { "reference": "Is 9:6-7", "text": "of Christ's government there will be no end" },
-        { "reference": "Dan 2:44", "text": "God's Kingdom shall stand forever" },
-        { "reference": "Dan 7:14", "text": "His kingdom shall not be destroyed" },
-        { "reference": "Lk 1:32-33", "text": "no end to Christ's kingdom" },
-        { "reference": "Mt 7:24", "text": "Jesus is like a wise man who built his house on a rock" },
-        { "reference": "Mt 13:24-30", "text": "Let wheat and weeds grow together until harvest" },
-        { "reference": "Mt 16:18", "text": "Gates of Hell will never prevail against Christ's Church" },
-        { "reference": "Jn 14:16", "text": "Holy Spirit will be with you forever" },
-        { "reference": "Mt 28:19-20", "text": "I am with you always, until the end of time" }
+        {
+          "reference": "Is 9:6-7",
+          "text": "of Christ's government there will be no end"
+        },
+        {
+          "reference": "Dan 2:44",
+          "text": "God's Kingdom shall stand forever"
+        },
+        {
+          "reference": "Dan 7:14",
+          "text": "His kingdom shall not be destroyed"
+        },
+        {
+          "reference": "Lk 1:32-33",
+          "text": "no end to Christ's kingdom"
+        },
+        {
+          "reference": "Mt 7:24",
+          "text": "Jesus is like a wise man who built his house on a rock"
+        },
+        {
+          "reference": "Mt 13:24-30",
+          "text": "Let wheat and weeds grow together until harvest"
+        },
+        {
+          "reference": "Mt 16:18",
+          "text": "Gates of Hell will never prevail against Christ's Church"
+        },
+        {
+          "reference": "Jn 14:16",
+          "text": "Holy Spirit will be with you forever"
+        },
+        {
+          "reference": "Mt 28:19-20",
+          "text": "I am with you always, until the end of time"
+        }
       ],
       "fatherQuotes": []
     },
@@ -163,26 +334,87 @@
       "name": "Primacy of Peter",
       "group": "Ecclesiology",
       "verses": [
-        { "reference": "Mt 16:18", "text": "upon this rock (Peter) I will build my Church" },
-        { "reference": "Mt 16:19", "text": "give you keys of the kingdom — power to bind and loose" },
-        { "reference": "Lk 22:32", "text": "Peter's faith will strengthen his brethren" },
-        { "reference": "Jn 21:17", "text": "given Christ's flock as chief shepherd" },
-        { "reference": "Mk 16:7", "text": "angel sent to announce resurrection to Peter" },
-        { "reference": "Lk 24:34", "text": "risen Jesus first appeared to Peter" },
-        { "reference": "Acts 1:13-26", "text": "Peter led Apostles in replacing Judas" },
-        { "reference": "Acts 2:14", "text": "Peter led Apostles in preaching on Pentecost" },
-        { "reference": "Acts 2:41", "text": "received first converts" },
-        { "reference": "Acts 3:6-7", "text": "performed first miracle after Pentecost" },
-        { "reference": "Acts 5:1-11", "text": "Peter pronounced judgment on Ananias and Sapphira" },
-        { "reference": "Acts 8:21", "text": "excommunicated first heretic, Simon Magnus" },
-        { "reference": "Acts 10:44-46", "text": "Peter received revelation to admit Gentiles into the Church" },
-        { "reference": "Acts 15:7-12", "text": "Peter led first council in Jerusalem" },
-        { "reference": "Acts 15:19", "text": "pronounces first dogmatic decision" },
-        { "reference": "Gal 1:18", "text": "after conversion, Paul visits chief Apostle" },
-        { "reference": "Gal 2:11-14", "text": "I opposed Cephas to his face, for his hypocrisy", "isObjVerse": true },
-        { "reference": "Mt 10:1-4; Mk 3:16-19; Lk 6:14-16; Acts 1:13", "text": "Peter's name always heads list of Apostles" },
-        { "reference": "Lk 9:32; Mk 16:7", "text": "'Peter and his companions' — Peter named first" },
-        { "reference": "Mt 18:21; Mk 8:29; Lk 8:45, 12:41; Jn 6:69", "text": "Peter spoke for the Apostles" }
+        {
+          "reference": "Mt 16:18",
+          "text": "upon this rock (Peter) I will build my Church"
+        },
+        {
+          "reference": "Mt 16:19",
+          "text": "give you keys of the kingdom — power to bind and loose"
+        },
+        {
+          "reference": "Lk 22:32",
+          "text": "Peter's faith will strengthen his brethren"
+        },
+        {
+          "reference": "Jn 21:17",
+          "text": "given Christ's flock as chief shepherd"
+        },
+        {
+          "reference": "Mk 16:7",
+          "text": "angel sent to announce resurrection to Peter"
+        },
+        {
+          "reference": "Lk 24:34",
+          "text": "risen Jesus first appeared to Peter"
+        },
+        {
+          "reference": "Acts 1:13-26",
+          "text": "Peter led Apostles in replacing Judas"
+        },
+        {
+          "reference": "Acts 2:14",
+          "text": "Peter led Apostles in preaching on Pentecost"
+        },
+        {
+          "reference": "Acts 2:41",
+          "text": "received first converts"
+        },
+        {
+          "reference": "Acts 3:6-7",
+          "text": "performed first miracle after Pentecost"
+        },
+        {
+          "reference": "Acts 5:1-11",
+          "text": "Peter pronounced judgment on Ananias and Sapphira"
+        },
+        {
+          "reference": "Acts 8:21",
+          "text": "excommunicated first heretic, Simon Magnus"
+        },
+        {
+          "reference": "Acts 10:44-46",
+          "text": "Peter received revelation to admit Gentiles into the Church"
+        },
+        {
+          "reference": "Acts 15:7-12",
+          "text": "Peter led first council in Jerusalem"
+        },
+        {
+          "reference": "Acts 15:19",
+          "text": "pronounces first dogmatic decision"
+        },
+        {
+          "reference": "Gal 1:18",
+          "text": "after conversion, Paul visits chief Apostle"
+        },
+        {
+          "reference": "Gal 2:11-14",
+          "text": "I opposed Cephas to his face, for his hypocrisy",
+          "isObjVerse": true
+        },
+        {
+          "reference": "Mt 10:1-4; Mk 3:16-19; Lk 6:14-16; Acts 1:13",
+          "text": "Peter's name always heads list of Apostles"
+        },
+        {
+          "reference": "Lk 9:32; Mk 16:7",
+          "text": "'Peter and his companions' — Peter named first"
+        },
+        {
+          "reference": "Mt 18:21; Mk 8:29; Lk 8:45, 12:41; Jn 6:69",
+          "text": "Peter spoke for the Apostles"
+        }
       ],
       "fatherQuotes": []
     },
@@ -191,19 +423,58 @@
       "name": "Apostolic Succession",
       "group": "Ecclesiology",
       "verses": [
-        { "reference": "2 Chr 19:11", "text": "high priest is over you in everything of the Lord's" },
-        { "reference": "Mal 2:7", "text": "seek instruction from priest, he is God's messenger" },
-        { "reference": "Eph 2:20", "text": "Church built upon foundation of Apostles and prophets" },
-        { "reference": "Eph 4:11", "text": "God gave some as Apostles, others as prophets" },
-        { "reference": "1 Cor 12:28-29", "text": "God designated in Church: Apostles…" },
-        { "reference": "Acts 1:20", "text": "let another take his office" },
-        { "reference": "Acts 1:25-26", "text": "Matthias takes Judas' apostolic ministry" },
-        { "reference": "1 Tim 3:1, 8; 5:17", "text": "qualifications for bishops, priests and deacons" },
-        { "reference": "1 Tim 4:14", "text": "gift conferred with the laying on of hands" },
-        { "reference": "1 Tim 5:22", "text": "do not lay hands too readily on anyone" },
-        { "reference": "Acts 14:23", "text": "they appointed presbyters in each church" },
-        { "reference": "2 Tim 2:2", "text": "what you heard, entrust to faithful men/teachers" },
-        { "reference": "Titus 1:5", "text": "appoint presbyters in every town" }
+        {
+          "reference": "2 Chr 19:11",
+          "text": "high priest is over you in everything of the Lord's"
+        },
+        {
+          "reference": "Mal 2:7",
+          "text": "seek instruction from priest, he is God's messenger"
+        },
+        {
+          "reference": "Eph 2:20",
+          "text": "Church built upon foundation of Apostles and prophets"
+        },
+        {
+          "reference": "Eph 4:11",
+          "text": "God gave some as Apostles, others as prophets"
+        },
+        {
+          "reference": "1 Cor 12:28-29",
+          "text": "God designated in Church: Apostles…"
+        },
+        {
+          "reference": "Acts 1:20",
+          "text": "let another take his office"
+        },
+        {
+          "reference": "Acts 1:25-26",
+          "text": "Matthias takes Judas' apostolic ministry"
+        },
+        {
+          "reference": "1 Tim 3:1, 8; 5:17",
+          "text": "qualifications for bishops, priests and deacons"
+        },
+        {
+          "reference": "1 Tim 4:14",
+          "text": "gift conferred with the laying on of hands"
+        },
+        {
+          "reference": "1 Tim 5:22",
+          "text": "do not lay hands too readily on anyone"
+        },
+        {
+          "reference": "Acts 14:23",
+          "text": "they appointed presbyters in each church"
+        },
+        {
+          "reference": "2 Tim 2:2",
+          "text": "what you heard, entrust to faithful men/teachers"
+        },
+        {
+          "reference": "Titus 1:5",
+          "text": "appoint presbyters in every town"
+        }
       ],
       "fatherQuotes": []
     },
@@ -212,16 +483,46 @@
       "name": "Real Presence of Christ in the Eucharist",
       "group": "Sacraments",
       "verses": [
-        { "reference": "Jn 6:35-71", "text": "Eucharist promised" },
-        { "reference": "Mt 26:26ff (Mk 14:22ff, Lk 22:17ff)", "text": "Eucharist instituted" },
-        { "reference": "1 Cor 10:16", "text": "Eucharist is participation in Christ's body and blood" },
-        { "reference": "1 Cor 11:23-29", "text": "receiving unworthily brings condemnation" },
-        { "reference": "Ex 12:8, 46", "text": "Paschal lamb had to be eaten" },
-        { "reference": "Jn 1:29", "text": "Jesus called Lamb of God" },
-        { "reference": "1 Cor 5:7", "text": "Jesus called 'paschal lamb who has been sacrificed'" },
-        { "reference": "Jn 4:31-34; Mt 16:5-12", "text": "Jesus talking symbolically about food — context for Jn 6" },
-        { "reference": "1 Cor 2:14–3:4", "text": "explains what 'the flesh' means in Jn 6:63" },
-        { "reference": "Ps 14:4; Is 9:18-20; Is 49:26; Mic 3:3; 2 Sm 23:15-17; Rv 17:6, 16", "text": "to symbolically eat and drink one's body and blood = assault" }
+        {
+          "reference": "Jn 6:35-71",
+          "text": "Eucharist promised"
+        },
+        {
+          "reference": "Mt 26:26ff (Mk 14:22ff, Lk 22:17ff)",
+          "text": "Eucharist instituted"
+        },
+        {
+          "reference": "1 Cor 10:16",
+          "text": "Eucharist is participation in Christ's body and blood"
+        },
+        {
+          "reference": "1 Cor 11:23-29",
+          "text": "receiving unworthily brings condemnation"
+        },
+        {
+          "reference": "Ex 12:8, 46",
+          "text": "Paschal lamb had to be eaten"
+        },
+        {
+          "reference": "Jn 1:29",
+          "text": "Jesus called Lamb of God"
+        },
+        {
+          "reference": "1 Cor 5:7",
+          "text": "Jesus called 'paschal lamb who has been sacrificed'"
+        },
+        {
+          "reference": "Jn 4:31-34; Mt 16:5-12",
+          "text": "Jesus talking symbolically about food — context for Jn 6"
+        },
+        {
+          "reference": "1 Cor 2:14–3:4",
+          "text": "explains what 'the flesh' means in Jn 6:63"
+        },
+        {
+          "reference": "Ps 14:4; Is 9:18-20; Is 49:26; Mic 3:3; 2 Sm 23:15-17; Rv 17:6, 16",
+          "text": "to symbolically eat and drink one's body and blood = assault"
+        }
       ],
       "fatherQuotes": [
         {
@@ -261,21 +562,66 @@
       "name": "Bible Alone or Bible Plus Tradition?",
       "group": "Scripture & Tradition",
       "verses": [
-        { "reference": "1 Cor 11:2", "text": "commends them for following Apostolic tradition" },
-        { "reference": "2 Thess 2:15", "text": "commands them to keep traditions" },
-        { "reference": "2 Thess 3:6", "text": "shun those acting not according to tradition" },
-        { "reference": "Jn 21:25", "text": "not everything Jesus said recorded in Scripture" },
-        { "reference": "Mk 13:31", "text": "heaven and earth shall pass away, but my word won't" },
-        { "reference": "Acts 20:35", "text": "Paul records a saying of Jesus not found in Gospels" },
-        { "reference": "2 Tim 1:13", "text": "follow my sound words; guard the truth" },
-        { "reference": "2 Tim 2:2", "text": "what you heard; entrust to faithful men" },
-        { "reference": "2 Pet 1:20", "text": "no prophecy is a matter of private interpretation" },
-        { "reference": "2 Pet 3:15-16", "text": "Paul's letters can be difficult to grasp and interpret" },
-        { "reference": "1 Pet 1:25", "text": "God's eternal word = word preached to you" },
-        { "reference": "Rom 10:17", "text": "faith comes from what is heard" },
-        { "reference": "1 Cor 15:1-2", "text": "being saved if you hold fast to the word I preached" },
-        { "reference": "Mk 16:15", "text": "go to whole world, proclaim gospel to every creature" },
-        { "reference": "Mt 23:2-3", "text": "chair of Moses — observe whatever they tell you" }
+        {
+          "reference": "1 Cor 11:2",
+          "text": "commends them for following Apostolic tradition"
+        },
+        {
+          "reference": "2 Thess 2:15",
+          "text": "commands them to keep traditions"
+        },
+        {
+          "reference": "2 Thess 3:6",
+          "text": "shun those acting not according to tradition"
+        },
+        {
+          "reference": "Jn 21:25",
+          "text": "not everything Jesus said recorded in Scripture"
+        },
+        {
+          "reference": "Mk 13:31",
+          "text": "heaven and earth shall pass away, but my word won't"
+        },
+        {
+          "reference": "Acts 20:35",
+          "text": "Paul records a saying of Jesus not found in Gospels"
+        },
+        {
+          "reference": "2 Tim 1:13",
+          "text": "follow my sound words; guard the truth"
+        },
+        {
+          "reference": "2 Tim 2:2",
+          "text": "what you heard; entrust to faithful men"
+        },
+        {
+          "reference": "2 Pet 1:20",
+          "text": "no prophecy is a matter of private interpretation"
+        },
+        {
+          "reference": "2 Pet 3:15-16",
+          "text": "Paul's letters can be difficult to grasp and interpret"
+        },
+        {
+          "reference": "1 Pet 1:25",
+          "text": "God's eternal word = word preached to you"
+        },
+        {
+          "reference": "Rom 10:17",
+          "text": "faith comes from what is heard"
+        },
+        {
+          "reference": "1 Cor 15:1-2",
+          "text": "being saved if you hold fast to the word I preached"
+        },
+        {
+          "reference": "Mk 16:15",
+          "text": "go to whole world, proclaim gospel to every creature"
+        },
+        {
+          "reference": "Mt 23:2-3",
+          "text": "chair of Moses — observe whatever they tell you"
+        }
       ],
       "fatherQuotes": [
         {
@@ -297,11 +643,29 @@
       "name": "Tradition Condemned?",
       "group": "Scripture & Tradition",
       "verses": [
-        { "reference": "Mt 15:3", "text": "why do you break God's commandments for your tradition?", "isObjVerse": true },
-        { "reference": "Mk 7:9", "text": "you set aside God's commandments to uphold tradition", "isObjVerse": true },
-        { "reference": "Col 2:8", "text": "avoid teaching based on human tradition", "isObjVerse": true },
-        { "reference": "2 Thess 2:15", "text": "hold fast to traditions, whether oral or by letter" },
-        { "reference": "2 Thess 3:6", "text": "shun those acting not according to tradition" }
+        {
+          "reference": "Mt 15:3",
+          "text": "why do you break God's commandments for your tradition?",
+          "isObjVerse": true
+        },
+        {
+          "reference": "Mk 7:9",
+          "text": "you set aside God's commandments to uphold tradition",
+          "isObjVerse": true
+        },
+        {
+          "reference": "Col 2:8",
+          "text": "avoid teaching based on human tradition",
+          "isObjVerse": true
+        },
+        {
+          "reference": "2 Thess 2:15",
+          "text": "hold fast to traditions, whether oral or by letter"
+        },
+        {
+          "reference": "2 Thess 3:6",
+          "text": "shun those acting not according to tradition"
+        }
       ],
       "fatherQuotes": []
     },
@@ -310,15 +674,42 @@
       "name": "Faith Alone or Faith Plus Works?",
       "group": "Soteriology",
       "verses": [
-        { "reference": "Jam 2:24", "text": "a man is justified by works and not by faith alone" },
-        { "reference": "Jam 2:26", "text": "faith without works is dead" },
-        { "reference": "Gal 5:6", "text": "the only thing that counts is faith working in love" },
-        { "reference": "1 Cor 13:2", "text": "faith without love is nothing" },
-        { "reference": "Jn 14:15", "text": "if you love me, keep my commandments" },
-        { "reference": "Mt 19:16-17", "text": "if you wish to enter into life, keep my commandments" },
-        { "reference": "Jn 15:14", "text": "you are my friends if you do what I command" },
-        { "reference": "Rom 2:2-8", "text": "eternal life by perseverance in good works" },
-        { "reference": "Eph 2:8-10", "text": "we are created in Christ for good works" }
+        {
+          "reference": "Jam 2:24",
+          "text": "a man is justified by works and not by faith alone"
+        },
+        {
+          "reference": "Jam 2:26",
+          "text": "faith without works is dead"
+        },
+        {
+          "reference": "Gal 5:6",
+          "text": "the only thing that counts is faith working in love"
+        },
+        {
+          "reference": "1 Cor 13:2",
+          "text": "faith without love is nothing"
+        },
+        {
+          "reference": "Jn 14:15",
+          "text": "if you love me, keep my commandments"
+        },
+        {
+          "reference": "Mt 19:16-17",
+          "text": "if you wish to enter into life, keep my commandments"
+        },
+        {
+          "reference": "Jn 15:14",
+          "text": "you are my friends if you do what I command"
+        },
+        {
+          "reference": "Rom 2:2-8",
+          "text": "eternal life by perseverance in good works"
+        },
+        {
+          "reference": "Eph 2:8-10",
+          "text": "we are created in Christ for good works"
+        }
       ],
       "fatherQuotes": []
     },
@@ -330,31 +721,76 @@
         {
           "title": "Past Event — I have been saved",
           "verses": [
-            { "reference": "Rom 8:24", "text": "for in hope we were saved" },
-            { "reference": "Eph 2:5, 8", "text": "by grace you have been saved through faith" },
-            { "reference": "2 Tim 1:9", "text": "he saved us, called us, according to His grace" },
-            { "reference": "Tit 3:5", "text": "He saved us through bath of rebirth, renewal by Holy Spirit" }
+            {
+              "reference": "Rom 8:24",
+              "text": "for in hope we were saved"
+            },
+            {
+              "reference": "Eph 2:5, 8",
+              "text": "by grace you have been saved through faith"
+            },
+            {
+              "reference": "2 Tim 1:9",
+              "text": "he saved us, called us, according to His grace"
+            },
+            {
+              "reference": "Tit 3:5",
+              "text": "He saved us through bath of rebirth, renewal by Holy Spirit"
+            }
           ]
         },
         {
           "title": "Present Process — I am being saved",
           "verses": [
-            { "reference": "Phil 2:12", "text": "work out your salvation with fear and trembling" },
-            { "reference": "1 Pet 1:9", "text": "as you attain the goal of your faith, salvation" }
+            {
+              "reference": "Phil 2:12",
+              "text": "work out your salvation with fear and trembling"
+            },
+            {
+              "reference": "1 Pet 1:9",
+              "text": "as you attain the goal of your faith, salvation"
+            }
           ]
         },
         {
           "title": "Future Event — I will be saved",
           "verses": [
-            { "reference": "Mt 10:22", "text": "he who endures to the end will be saved" },
-            { "reference": "Mt 24:13", "text": "he who perseveres to the end will be saved" },
-            { "reference": "Mk 8:35", "text": "whoever loses his life for my sake will save it" },
-            { "reference": "Acts 15:11", "text": "we shall be saved through the grace of Jesus" },
-            { "reference": "Rom 5:9-10", "text": "since we are now justified, we shall be saved" },
-            { "reference": "Rom 13:11", "text": "salvation is nearer now than first believed" },
-            { "reference": "1 Cor 3:15", "text": "he will be saved, but only as through fire" },
-            { "reference": "1 Cor 5:5", "text": "deliver man to Satan so his spirit may be saved" },
-            { "reference": "Heb 9:28", "text": "Jesus will appear a second time, to bring salvation" }
+            {
+              "reference": "Mt 10:22",
+              "text": "he who endures to the end will be saved"
+            },
+            {
+              "reference": "Mt 24:13",
+              "text": "he who perseveres to the end will be saved"
+            },
+            {
+              "reference": "Mk 8:35",
+              "text": "whoever loses his life for my sake will save it"
+            },
+            {
+              "reference": "Acts 15:11",
+              "text": "we shall be saved through the grace of Jesus"
+            },
+            {
+              "reference": "Rom 5:9-10",
+              "text": "since we are now justified, we shall be saved"
+            },
+            {
+              "reference": "Rom 13:11",
+              "text": "salvation is nearer now than first believed"
+            },
+            {
+              "reference": "1 Cor 3:15",
+              "text": "he will be saved, but only as through fire"
+            },
+            {
+              "reference": "1 Cor 5:5",
+              "text": "deliver man to Satan so his spirit may be saved"
+            },
+            {
+              "reference": "Heb 9:28",
+              "text": "Jesus will appear a second time, to bring salvation"
+            }
           ]
         }
       ],
@@ -366,14 +802,38 @@
       "name": "Good Works",
       "group": "Soteriology",
       "verses": [
-        { "reference": "Mt 7:21", "text": "not lord lord, but he who does the will of the Father" },
-        { "reference": "Mt 19:16-17", "text": "if you want eternal life, keep commandments" },
-        { "reference": "Jn 14:21", "text": "he who keeps my commandments loves me" },
-        { "reference": "Rom 2:2-8", "text": "eternal life by perseverance in good works" },
-        { "reference": "Gal 5:4-6", "text": "nothing counts but faith working through love" },
-        { "reference": "Eph 2:8-10", "text": "we are created in Christ Jesus for good works" },
-        { "reference": "Phil 2:12-13", "text": "work out salvation with fear and trembling" },
-        { "reference": "Jam 2:14-24", "text": "a man is justified by works and not faith alone" }
+        {
+          "reference": "Mt 7:21",
+          "text": "not lord lord, but he who does the will of the Father"
+        },
+        {
+          "reference": "Mt 19:16-17",
+          "text": "if you want eternal life, keep commandments"
+        },
+        {
+          "reference": "Jn 14:21",
+          "text": "he who keeps my commandments loves me"
+        },
+        {
+          "reference": "Rom 2:2-8",
+          "text": "eternal life by perseverance in good works"
+        },
+        {
+          "reference": "Gal 5:4-6",
+          "text": "nothing counts but faith working through love"
+        },
+        {
+          "reference": "Eph 2:8-10",
+          "text": "we are created in Christ Jesus for good works"
+        },
+        {
+          "reference": "Phil 2:12-13",
+          "text": "work out salvation with fear and trembling"
+        },
+        {
+          "reference": "Jam 2:14-24",
+          "text": "a man is justified by works and not faith alone"
+        }
       ],
       "fatherQuotes": []
     },
@@ -382,12 +842,30 @@
       "name": "Judged According to Deeds",
       "group": "Soteriology",
       "verses": [
-        { "reference": "Rom 2:5-8", "text": "God will repay each man according to his works" },
-        { "reference": "2 Cor 5:10", "text": "each shall receive recompense for what he did in body" },
-        { "reference": "2 Cor 11:15", "text": "their end will correspond to their deeds" },
-        { "reference": "1 Pet 1:17", "text": "God judges impartially according to one's works" },
-        { "reference": "Rev 20:12-13", "text": "dead judged according to their deeds" },
-        { "reference": "Col 3:24-25", "text": "will receive due payment for whatever you do" }
+        {
+          "reference": "Rom 2:5-8",
+          "text": "God will repay each man according to his works"
+        },
+        {
+          "reference": "2 Cor 5:10",
+          "text": "each shall receive recompense for what he did in body"
+        },
+        {
+          "reference": "2 Cor 11:15",
+          "text": "their end will correspond to their deeds"
+        },
+        {
+          "reference": "1 Pet 1:17",
+          "text": "God judges impartially according to one's works"
+        },
+        {
+          "reference": "Rev 20:12-13",
+          "text": "dead judged according to their deeds"
+        },
+        {
+          "reference": "Col 3:24-25",
+          "text": "will receive due payment for whatever you do"
+        }
       ],
       "fatherQuotes": []
     },
@@ -396,16 +874,46 @@
       "name": "Assurance of Salvation?",
       "group": "Soteriology",
       "verses": [
-        { "reference": "Mt 7:21", "text": "not everyone saying 'Lord, Lord' will inherit" },
-        { "reference": "Mt 24:13", "text": "those who persevere to the end will be saved" },
-        { "reference": "Rom 11:22", "text": "remain in His kindness or you will be cut off" },
-        { "reference": "Phil 2:12", "text": "work out your salvation with fear and trembling" },
-        { "reference": "1 Cor 9:27", "text": "I drive my body for fear of being disqualified" },
-        { "reference": "1 Cor 10:11-12", "text": "those thinking they are secure may fall" },
-        { "reference": "Gal 5:4", "text": "separated from Christ, you've fallen from grace" },
-        { "reference": "2 Tim 2:11-13", "text": "must hold out to the end to reign with Christ" },
-        { "reference": "Heb 6:4-6", "text": "describes sharers in Holy Spirit who then fall away" },
-        { "reference": "Heb 10:26-27", "text": "if sinning deliberately after receiving truth, judgment" }
+        {
+          "reference": "Mt 7:21",
+          "text": "not everyone saying 'Lord, Lord' will inherit"
+        },
+        {
+          "reference": "Mt 24:13",
+          "text": "those who persevere to the end will be saved"
+        },
+        {
+          "reference": "Rom 11:22",
+          "text": "remain in His kindness or you will be cut off"
+        },
+        {
+          "reference": "Phil 2:12",
+          "text": "work out your salvation with fear and trembling"
+        },
+        {
+          "reference": "1 Cor 9:27",
+          "text": "I drive my body for fear of being disqualified"
+        },
+        {
+          "reference": "1 Cor 10:11-12",
+          "text": "those thinking they are secure may fall"
+        },
+        {
+          "reference": "Gal 5:4",
+          "text": "separated from Christ, you've fallen from grace"
+        },
+        {
+          "reference": "2 Tim 2:11-13",
+          "text": "must hold out to the end to reign with Christ"
+        },
+        {
+          "reference": "Heb 6:4-6",
+          "text": "describes sharers in Holy Spirit who then fall away"
+        },
+        {
+          "reference": "Heb 10:26-27",
+          "text": "if sinning deliberately after receiving truth, judgment"
+        }
       ],
       "fatherQuotes": []
     },
@@ -414,14 +922,38 @@
       "name": "Baptismal Regeneration",
       "group": "Sacraments",
       "verses": [
-        { "reference": "Jn 3:5, 22", "text": "born of water and Spirit; Apostles began baptizing" },
-        { "reference": "Tit 3:5", "text": "He saved us through a bath of rebirth, renewal by the Holy Spirit" },
-        { "reference": "Acts 2:37-38", "text": "repent, be baptized, receive gift of Holy Spirit" },
-        { "reference": "Acts 22:16", "text": "get yourself baptized and have your sins washed away" },
-        { "reference": "1 Cor 6:11", "text": "you were washed, sanctified, justified" },
-        { "reference": "Rom 6:3-4", "text": "baptized into death; live in newness of life" },
-        { "reference": "1 Pet 3:21", "text": "baptism … now saves you" },
-        { "reference": "Heb 10:22", "text": "heart sprinkled, bodies washed in pure water" }
+        {
+          "reference": "Jn 3:5, 22",
+          "text": "born of water and Spirit; Apostles began baptizing"
+        },
+        {
+          "reference": "Tit 3:5",
+          "text": "He saved us through a bath of rebirth, renewal by the Holy Spirit"
+        },
+        {
+          "reference": "Acts 2:37-38",
+          "text": "repent, be baptized, receive gift of Holy Spirit"
+        },
+        {
+          "reference": "Acts 22:16",
+          "text": "get yourself baptized and have your sins washed away"
+        },
+        {
+          "reference": "1 Cor 6:11",
+          "text": "you were washed, sanctified, justified"
+        },
+        {
+          "reference": "Rom 6:3-4",
+          "text": "baptized into death; live in newness of life"
+        },
+        {
+          "reference": "1 Pet 3:21",
+          "text": "baptism … now saves you"
+        },
+        {
+          "reference": "Heb 10:22",
+          "text": "heart sprinkled, bodies washed in pure water"
+        }
       ],
       "fatherQuotes": []
     },
@@ -430,15 +962,42 @@
       "name": "Health and Wealth Gospel?",
       "group": "Soteriology",
       "verses": [
-        { "reference": "Mt 10:38", "text": "no 'take cross and follow me' = not worthy of me" },
-        { "reference": "Rom 8:16-17", "text": "heirs with Christ, if only we suffer with him" },
-        { "reference": "Rom 8:18", "text": "present suffering nothing compared with future glory" },
-        { "reference": "Phil 1:28-29", "text": "granted to believe, also to suffer for him" },
-        { "reference": "Col 1:24", "text": "filling up what is lacking in Christ's sufferings" },
-        { "reference": "Heb 12:5-7", "text": "whom God loves, he disciplines as sons" },
-        { "reference": "Heb 12:11", "text": "discipline seems painful, but brings righteousness" },
-        { "reference": "1 Pet 1:6", "text": "for a while you must suffer various trials" },
-        { "reference": "1 Pet 2:19-21", "text": "suffering is grace; Jesus suffered as our example" }
+        {
+          "reference": "Mt 10:38",
+          "text": "no 'take cross and follow me' = not worthy of me"
+        },
+        {
+          "reference": "Rom 8:16-17",
+          "text": "heirs with Christ, if only we suffer with him"
+        },
+        {
+          "reference": "Rom 8:18",
+          "text": "present suffering nothing compared with future glory"
+        },
+        {
+          "reference": "Phil 1:28-29",
+          "text": "granted to believe, also to suffer for him"
+        },
+        {
+          "reference": "Col 1:24",
+          "text": "filling up what is lacking in Christ's sufferings"
+        },
+        {
+          "reference": "Heb 12:5-7",
+          "text": "whom God loves, he disciplines as sons"
+        },
+        {
+          "reference": "Heb 12:11",
+          "text": "discipline seems painful, but brings righteousness"
+        },
+        {
+          "reference": "1 Pet 1:6",
+          "text": "for a while you must suffer various trials"
+        },
+        {
+          "reference": "1 Pet 2:19-21",
+          "text": "suffering is grace; Jesus suffered as our example"
+        }
       ],
       "fatherQuotes": []
     },
@@ -447,35 +1006,1641 @@
       "name": "Divinity of Jesus",
       "group": "Christology",
       "verses": [
-        { "reference": "Jn 1:1", "text": "the Word was God" },
-        { "reference": "Jn 1:14-15", "text": "glory of Father's only Son, full of grace and truth" },
-        { "reference": "Jn 8:19", "text": "if you knew me, you would know my Father" },
-        { "reference": "Jn 8:58-59", "text": "I assure you, before Abraham was, I AM" },
-        { "reference": "Jn 10:30-33", "text": "the Father and I are one (see Ex 3:14, 20:7, Lev 19:12, 24:14-16)" },
-        { "reference": "Jn 10:38", "text": "the Father is in me and I am in the Father" },
-        { "reference": "Jn 12:45", "text": "whoever sees me sees the one who sent me" },
-        { "reference": "Jn 14:8-12", "text": "whoever has seen me has seen the Father" },
-        { "reference": "Jn 20:28", "text": "Jesus accepts Thomas's 'my Lord and my God'" },
-        { "reference": "Col 2:9", "text": "in Him dwells whole fullness of deity bodily" },
-        { "reference": "Acts 20:28", "text": "Church of God he acquired with His blood" },
-        { "reference": "Eph 1:7", "text": "blood of His Son Jesus cleanses from all sin" },
-        { "reference": "Tit 2:13", "text": "glory of our great God and Savior, Jesus Christ" }
+        {
+          "reference": "Jn 1:1",
+          "text": "the Word was God"
+        },
+        {
+          "reference": "Jn 1:14-15",
+          "text": "glory of Father's only Son, full of grace and truth"
+        },
+        {
+          "reference": "Jn 8:19",
+          "text": "if you knew me, you would know my Father"
+        },
+        {
+          "reference": "Jn 8:58-59",
+          "text": "I assure you, before Abraham was, I AM"
+        },
+        {
+          "reference": "Jn 10:30-33",
+          "text": "the Father and I are one (see Ex 3:14, 20:7, Lev 19:12, 24:14-16)"
+        },
+        {
+          "reference": "Jn 10:38",
+          "text": "the Father is in me and I am in the Father"
+        },
+        {
+          "reference": "Jn 12:45",
+          "text": "whoever sees me sees the one who sent me"
+        },
+        {
+          "reference": "Jn 14:8-12",
+          "text": "whoever has seen me has seen the Father"
+        },
+        {
+          "reference": "Jn 20:28",
+          "text": "Jesus accepts Thomas's 'my Lord and my God'"
+        },
+        {
+          "reference": "Col 2:9",
+          "text": "in Him dwells whole fullness of deity bodily"
+        },
+        {
+          "reference": "Acts 20:28",
+          "text": "Church of God he acquired with His blood"
+        },
+        {
+          "reference": "Eph 1:7",
+          "text": "blood of His Son Jesus cleanses from all sin"
+        },
+        {
+          "reference": "Tit 2:13",
+          "text": "glory of our great God and Savior, Jesus Christ"
+        }
       ],
       "fatherQuotes": []
+    },
+    {
+      "id": "jesus-messiah",
+      "name": "Jesus is the Messiah",
+      "group": "Christology",
+      "verses": [],
+      "fatherQuotes": [],
+      "sections": [
+        {
+          "title": "Genesis",
+          "verses": [
+            {
+              "reference": "Gen 3:15; Gal 4:4-5; Mt 1:18",
+              "text": "Seed of a woman (virgin birth)"
+            },
+            {
+              "reference": "Gen 3:15; Heb 2:14; 1 Jn 3:8",
+              "text": "He will bruise Satan's head"
+            },
+            {
+              "reference": "Gen 5:24; Mk 16:19",
+              "text": "The bodily ascension to heaven illustrated"
+            },
+            {
+              "reference": "Gen 9:26-27; Lk 3:36",
+              "text": "The God of Shem will be the Son of Shem"
+            },
+            {
+              "reference": "Gen 12:3; Gal 3:8; Acts 3:25-26",
+              "text": "Seed of Abraham will bless all nations"
+            },
+            {
+              "reference": "Gen 12:7; Gal 3:16",
+              "text": "The Promise made to Abraham's Seed"
+            },
+            {
+              "reference": "Gen 14:18; Heb 6:20",
+              "text": "A priest after the order of Melchizedek"
+            },
+            {
+              "reference": "Gen 14:18; Heb 7:2",
+              "text": "King of Peace and Righteousness"
+            },
+            {
+              "reference": "Gen 14:18; Mt 26:26-29",
+              "text": "The Last Supper foreshadowed"
+            },
+            {
+              "reference": "Gen 17:19; Rom 9:7",
+              "text": "Seed of Isaac (Gen 21:12)"
+            },
+            {
+              "reference": "Gen 22:8; Jn 1:29",
+              "text": "The Lamb of God promised"
+            },
+            {
+              "reference": "Gen 22:18; Gal 3:16",
+              "text": "As Isaac's seed, will bless all nations"
+            },
+            {
+              "reference": "Gen 26:2-5; Heb 11:18",
+              "text": "The Seed of Isaac promised as the Redeemer"
+            },
+            {
+              "reference": "Gen 28:12; Jn 1:51",
+              "text": "The Bridge to heaven"
+            },
+            {
+              "reference": "Gen 28:14; Lk 3:34",
+              "text": "The Seed of Jacob"
+            },
+            {
+              "reference": "Gen 49:10; Lk 2:1-7; Gal 4:4",
+              "text": "The time of His coming"
+            },
+            {
+              "reference": "Gen 49:10; Lk 3:33",
+              "text": "The Seed of Judah"
+            },
+            {
+              "reference": "Gen 49:10; Jn 17:3",
+              "text": "Called Shiloh or One Sent"
+            },
+            {
+              "reference": "Gen 49:10; Jn 11:47-52",
+              "text": "Messiah to come before Judah lost identity"
+            },
+            {
+              "reference": "Gen 49:10; Jn 10:16",
+              "text": "Unto Him shall the obedience of the people be"
+            }
+          ]
+        },
+        {
+          "title": "Exodus",
+          "verses": [
+            {
+              "reference": "Ex 3:13-15; Jn 4:26; 8:58",
+              "text": "The Great \"I AM\""
+            },
+            {
+              "reference": "Ex 12:5; Heb 9:14; 1 Pet 1:19",
+              "text": "A Lamb without blemish"
+            },
+            {
+              "reference": "Ex 12:13; Rom 5:8",
+              "text": "The blood of the Lamb saves from wrath"
+            },
+            {
+              "reference": "Ex 12:21-27; 1 Cor 5:7",
+              "text": "Christ is our Passover"
+            },
+            {
+              "reference": "Ex 12:46; Jn 19:31-36",
+              "text": "Not a bone of the Lamb to be broken"
+            },
+            {
+              "reference": "Ex 15:2; Acts 7:55-56",
+              "text": "His exaltation predicted as Yeshua"
+            },
+            {
+              "reference": "Ex 15:11; Lk 1:35; Acts 4:27",
+              "text": "His Character-Holiness"
+            },
+            {
+              "reference": "Ex 17:6; 1 Cor 10:4",
+              "text": "The Spiritual Rock of Israel"
+            },
+            {
+              "reference": "Ex 33:19; Lk 1:72",
+              "text": "His Character-Merciful"
+            }
+          ]
+        },
+        {
+          "title": "Leviticus",
+          "verses": [
+            {
+              "reference": "Lev 1:2-9; Eph 5:2",
+              "text": "His sacrifice a sweet smelling savor unto God"
+            },
+            {
+              "reference": "Lev 14:11; Lk 5:12-14; Acts 6:7",
+              "text": "The leper cleansed-Sign to priesthood"
+            },
+            {
+              "reference": "Lev 16:15-17; Heb 9:7-14",
+              "text": "Prefigures Christ's once-for-all death"
+            },
+            {
+              "reference": "Lev 16:27; Mt 27:33; Heb. 13:11-12",
+              "text": "Suffering outside the Camp"
+            },
+            {
+              "reference": "Lev 17:11; Mt 26:28; Mk 10:45",
+              "text": "The Blood-the life of the flesh"
+            },
+            {
+              "reference": "Lev 17:11; Rom. 3:23-24; 1 Jn 1:7",
+              "text": "It is the blood that makes atonement"
+            },
+            {
+              "reference": "Lev 23:36-37; Jn 7:37",
+              "text": "The Drink-offering: \"If any man thirst\""
+            }
+          ]
+        },
+        {
+          "title": "Numbers",
+          "verses": [
+            {
+              "reference": "Num 9:12; Jn 19:31-36",
+              "text": "Not a bone of Him broken"
+            },
+            {
+              "reference": "Num 21:9; Jn 3:14-18; 12:32",
+              "text": "The serpent on a pole-Christ lifted up"
+            },
+            {
+              "reference": "Num 24:17; Jn 1:14; Gal 4:4",
+              "text": "Time: \"I shall see him, but not now.\""
+            }
+          ]
+        },
+        {
+          "title": "Deuteronomy",
+          "verses": [
+            {
+              "reference": "Dt 18:15; Jn 6:14",
+              "text": "\"This is of a truth that prophet\""
+            },
+            {
+              "reference": "Dt 18:15-16; Jn 5:45-47",
+              "text": "\"Had you believed Moses, you would believe me.\""
+            },
+            {
+              "reference": "Dt 18:18; Jn 8:28-29",
+              "text": "Sent by the Father to speak His word"
+            },
+            {
+              "reference": "Dt 18:19; Acts 3:22-23",
+              "text": "Whoever will not hear must bear his sin"
+            },
+            {
+              "reference": "Dt 21:23; Gal 3:10-13",
+              "text": "Cursed is he that hangs on a tree"
+            }
+          ]
+        },
+        {
+          "title": "Joshua",
+          "verses": [
+            {
+              "reference": "Jos 5:14-15; Heb 2:10",
+              "text": "The Captain of our salvation"
+            }
+          ]
+        },
+        {
+          "title": "Ruth",
+          "verses": [
+            {
+              "reference": "Ruth 4:4-10; Eph 1:3-7",
+              "text": "Christ, our kinsman, has redeemed us"
+            }
+          ]
+        },
+        {
+          "title": "1 Samuel",
+          "verses": [
+            {
+              "reference": "1 Sam 2:35; Heb. 2:17; 3:1-3, 6; 7:24-25",
+              "text": "A Faithful Priest"
+            },
+            {
+              "reference": "1 Sam 2:10; Mt 28:18; Jn 12:15",
+              "text": "Shall be an anointed King to the Lord"
+            }
+          ]
+        },
+        {
+          "title": "2 Samuel",
+          "verses": [
+            {
+              "reference": "2 Sam 7:12; Mt 1:1",
+              "text": "David's Seed"
+            },
+            {
+              "reference": "2 Sam 7:13; 2 Pet 1:11",
+              "text": "His Kingdom is everlasting"
+            },
+            {
+              "reference": "2 Sam 7:14; Lk 1:32; Rom 1:3-4",
+              "text": "The Son of God"
+            },
+            {
+              "reference": "2 Sam 7:16; Lk 3:31; Rev 22:16",
+              "text": "David's house established forever"
+            }
+          ]
+        },
+        {
+          "title": "2 Kings",
+          "verses": [
+            {
+              "reference": "2 Kings 2:11; Lk 24:51",
+              "text": "The bodily ascension to heaven illustrated"
+            }
+          ]
+        },
+        {
+          "title": "1 Chronicles",
+          "verses": [
+            {
+              "reference": "1 Chr 17:11; Mt 1:1; 9:27",
+              "text": "David's Seed"
+            },
+            {
+              "reference": "1 Chr 17:12-13; Lk 1:32-33",
+              "text": "To reign on David's throne forever"
+            },
+            {
+              "reference": "1 Chr 17:13; Heb 1:5",
+              "text": "\"I will be His Father, He...my Son.\""
+            }
+          ]
+        },
+        {
+          "title": "Job",
+          "verses": [
+            {
+              "reference": "Job 9:32-33; 1 Tim 2:5",
+              "text": "Mediator between man and God"
+            },
+            {
+              "reference": "Job 19:23-27; Jn 5:24-29",
+              "text": "The Resurrection predicted"
+            }
+          ]
+        },
+        {
+          "title": "Psalms",
+          "verses": [
+            {
+              "reference": "Ps 2:1-3; Acts 4:25-28",
+              "text": "The enmity of kings foreordained"
+            },
+            {
+              "reference": "Ps 2:2; Jn 1:41; Acts 2:36",
+              "text": "To own the title, Anointed (Christ)"
+            },
+            {
+              "reference": "Ps 2:6; Jn 8:46; Rev 3:7",
+              "text": "His Character-Holiness"
+            },
+            {
+              "reference": "Ps 2:6; Mt 2:2",
+              "text": "To own the title King"
+            },
+            {
+              "reference": "Ps 2:7; Mt 3:17; Rom 1:4",
+              "text": "Declared the Beloved Son"
+            },
+            {
+              "reference": "Ps 2:7-8; Acts 13:29-33",
+              "text": "The Crucifixion and Resurrection intimated"
+            },
+            {
+              "reference": "Ps 2:8-9; Rev 2:27; 12:5; 19:15",
+              "text": "Rule the nations with a rod of iron"
+            },
+            {
+              "reference": "Ps 2:12; Jn 20:31",
+              "text": "Life comes through faith in Him"
+            },
+            {
+              "reference": "Ps 8:2; Mt 21:16",
+              "text": "The mouths of babes perfect His praise"
+            },
+            {
+              "reference": "Ps 8:5-6; Heb 2:5-9",
+              "text": "His humiliation and exaltation"
+            },
+            {
+              "reference": "Ps 9:7-10; Acts 17:31",
+              "text": "Judge the world in righteousness"
+            },
+            {
+              "reference": "Ps 16:10; Acts 2:31; 13:35",
+              "text": "Was not to see corruption"
+            },
+            {
+              "reference": "Ps 16:9-11; Jn 20:9",
+              "text": "Was to arise from the dead"
+            },
+            {
+              "reference": "Ps 17:15; Lk 24:6",
+              "text": "The resurrection predicted"
+            },
+            {
+              "reference": "Ps 18:2-3; Lk 1:69-71",
+              "text": "The horn of salvation"
+            },
+            {
+              "reference": "Ps 22:1; 2 Cor 5:21",
+              "text": "Forsaken because of sins of others"
+            },
+            {
+              "reference": "Ps 22:1; Mt 27:46",
+              "text": "\"My God, my God, why have You forsaken me?\""
+            },
+            {
+              "reference": "Ps 22:2; Mt 27:45",
+              "text": "Darkness upon Calvary for three hours"
+            },
+            {
+              "reference": "Ps 22:7; Mt 27:39-44",
+              "text": "They shoot out the lip and shake the head"
+            },
+            {
+              "reference": "Ps 22:8; Mt 27:43",
+              "text": "\"He trusted in God, let Him deliver Him\""
+            },
+            {
+              "reference": "Ps 22:9-10; Lk 2:7",
+              "text": "Born the Savior"
+            },
+            {
+              "reference": "Ps 22:12-13; Jn 19:6",
+              "text": "They seek His death"
+            },
+            {
+              "reference": "Ps 22:14; Jn 19:34",
+              "text": "His blood poured out when they pierced His side"
+            },
+            {
+              "reference": "Ps 22:14-15; Mk 15:34-37",
+              "text": "Suffered agony on Calvary"
+            },
+            {
+              "reference": "Ps 22:15; Jn 19:28",
+              "text": "He thirsted"
+            },
+            {
+              "reference": "Ps 22:16; Jn 19:34-37; 20:27",
+              "text": "They pierced His hands and His feet"
+            },
+            {
+              "reference": "Ps 22:17-18; Lk 23:34-35",
+              "text": "Stripped Him before the stares of men"
+            },
+            {
+              "reference": "Ps 22:18; Jn 19:23-24",
+              "text": "They parted His garments"
+            },
+            {
+              "reference": "Ps 22:20-21; Lk 23:46",
+              "text": "He committed Himself to God"
+            },
+            {
+              "reference": "Ps 22:20-21; Heb 2:14",
+              "text": "Satanic power bruising the Redeemer's heel"
+            },
+            {
+              "reference": "Ps 22:22; Jn 20:17",
+              "text": "His Resurrection declared"
+            },
+            {
+              "reference": "Ps 22:27-28; Col 1:16",
+              "text": "He shall be the governor of the nations"
+            },
+            {
+              "reference": "Ps 22:31; Jn 19:30; Heb 10:10-12, 14, 18",
+              "text": "\"It is finished\""
+            },
+            {
+              "reference": "Ps 23:1; Jn 10:11; 1 Pet 2:25",
+              "text": "\"I am the Good Shepherd\""
+            },
+            {
+              "reference": "Ps 24:3; Acts 1:11; Phil 2:9",
+              "text": "His exaltation predicted"
+            },
+            {
+              "reference": "Ps 30:3; Acts 2:32",
+              "text": "His resurrection predicted"
+            },
+            {
+              "reference": "Ps 31:5; Lk 23:46",
+              "text": "\"Into Your hands I commit my spirit\""
+            },
+            {
+              "reference": "Ps 31:11; Mk 14:50",
+              "text": "His acquaintances fled from Him"
+            },
+            {
+              "reference": "Ps 31:13; Mt 27:1; Jn 11:53",
+              "text": "They took counsel to put Him to death"
+            },
+            {
+              "reference": "Ps 31:14-15; Mt 27:43",
+              "text": "\"He trusted in God, let Him deliver him\""
+            },
+            {
+              "reference": "Ps 34:20; Jn 19:31-36",
+              "text": "Not a bone of Him broken"
+            },
+            {
+              "reference": "Ps 35:11; Mt 26:59",
+              "text": "False witnesses rose up against Him"
+            },
+            {
+              "reference": "Ps 35:19; Jn 15:25",
+              "text": "He was hated without a cause"
+            },
+            {
+              "reference": "Ps 38:11; Lk 23:49",
+              "text": "His friends stood afar off"
+            },
+            {
+              "reference": "Ps 38:12; Mk 14:1; Mt 22:15",
+              "text": "Enemies try to entangle Him by craft"
+            },
+            {
+              "reference": "Ps 38:12-13; Mt 27:12-14",
+              "text": "Silent before His accusers"
+            },
+            {
+              "reference": "Ps 38:20; Acts 10:38",
+              "text": "He went about doing good"
+            },
+            {
+              "reference": "Ps 40:2-5; Jn 20:20",
+              "text": "The joy of His resurrection predicted"
+            },
+            {
+              "reference": "Ps 40:6-8; Jn 4:34; Heb 10:5-10",
+              "text": "His delight-the will of the Father"
+            },
+            {
+              "reference": "Ps 40:9; Mt 4:17",
+              "text": "He was to preach the Righteousness in Israel"
+            },
+            {
+              "reference": "Ps 40:14; Jn 18:4-6",
+              "text": "Confronted by adversaries in the Garden"
+            },
+            {
+              "reference": "Ps 41:9; Jn 13:18",
+              "text": "Betrayed by a familiar friend"
+            },
+            {
+              "reference": "Ps 45:2; Jn 1:17; Lk 4:22",
+              "text": "Words of Grace come from His lips"
+            },
+            {
+              "reference": "Ps 45:6; Heb 1:8",
+              "text": "To own the title, God or Elohim"
+            },
+            {
+              "reference": "Ps 45:7; Mt 3:16; Heb. 1:9",
+              "text": "A special anointing by the Holy Spirit"
+            },
+            {
+              "reference": "Ps 45:7-8; Lk 2:11",
+              "text": "Called the Christ (Messiah or Anointed)"
+            },
+            {
+              "reference": "Ps 45:17; Eph 1:20-21; Heb. 1:8",
+              "text": "His name remembered forever"
+            },
+            {
+              "reference": "Ps 55:12-14; Jn 13:18",
+              "text": "Betrayed by a friend, not an enemy"
+            },
+            {
+              "reference": "Ps 55:15; Mt 27:3-5; Acts 1:16-19",
+              "text": "Unrepentant death of the Betrayer"
+            },
+            {
+              "reference": "Ps 68:18; Eph 4:7-16",
+              "text": "To give gifts to men"
+            },
+            {
+              "reference": "Ps 68:18; Lk 24:51",
+              "text": "Ascended into Heaven"
+            },
+            {
+              "reference": "Ps 69:4; Jn 15:25",
+              "text": "Hated without a cause"
+            },
+            {
+              "reference": "Ps 69:8; Jn 1:11; 7:5",
+              "text": "A stranger to own brethren"
+            },
+            {
+              "reference": "Ps 69:9; Jn 2:17",
+              "text": "Zealous for the Lord's House"
+            },
+            {
+              "reference": "Ps 69:14-20; Mt 26:36-45",
+              "text": "Messiah's anguish of soul before crucifixion"
+            },
+            {
+              "reference": "Ps 69:20; Mt 26:38",
+              "text": "\"My soul is exceeding sorrowful\""
+            },
+            {
+              "reference": "Ps 69:21; Mt 27:34",
+              "text": "Given vinegar in thirst"
+            },
+            {
+              "reference": "Ps 69:26; Jn 17:4; 18:11",
+              "text": "The Savior given and smitten by God"
+            },
+            {
+              "reference": "Ps 72:10-11; Mt 2:1-11",
+              "text": "Great persons were to visit Him"
+            },
+            {
+              "reference": "Ps 72:16; Jn 12:24-25",
+              "text": "The corn of wheat to fall into the Ground"
+            },
+            {
+              "reference": "Ps 72:17; Jn 1:12-13",
+              "text": "Belief on His name will produce offspring"
+            },
+            {
+              "reference": "Ps 72:17; Gal 3:8",
+              "text": "All nations shall be blessed by Him"
+            },
+            {
+              "reference": "Ps 72:17; Jn 12:13; Rev 5:8-12",
+              "text": "All nations shall call Him blessed"
+            },
+            {
+              "reference": "Ps 78:1-2; Mt 13:34-35",
+              "text": "He would teach in parables"
+            },
+            {
+              "reference": "Ps 78:2; Mt 7:29",
+              "text": "To speak the Wisdom of God with authority"
+            },
+            {
+              "reference": "Ps 80:17; Mk 14:61-62",
+              "text": "The Man of God's right hand"
+            },
+            {
+              "reference": "Ps 88; Mt 27:26-50",
+              "text": "The Suffering and Reproach of Calvary"
+            },
+            {
+              "reference": "Ps 88:8; Lk 23:49",
+              "text": "They stood afar off and watched"
+            },
+            {
+              "reference": "Ps 89:27; Col 1:15-18",
+              "text": "Firstborn"
+            },
+            {
+              "reference": "Ps 89:27; Lk 1:32-33",
+              "text": "Emmanuel to be higher than earthly kings"
+            },
+            {
+              "reference": "Ps 89:35-37; Lk 1:32-33",
+              "text": "David's Seed, throne, kingdom endure forever"
+            },
+            {
+              "reference": "Ps 89:36-37; Rev 1:5; 19:11",
+              "text": "His character-Faithfulness"
+            },
+            {
+              "reference": "Ps 90:2; Jn 1:1",
+              "text": "He is from everlasting (Micah 5:2)"
+            },
+            {
+              "reference": "Ps 91:11-12; Lk 4:10-11",
+              "text": "Identified as Messianic, used to tempt Christ"
+            },
+            {
+              "reference": "Ps 97:9; Acts 1:11; Eph 1:20",
+              "text": "His exaltation predicted"
+            },
+            {
+              "reference": "Ps 100:5; Mt 19:16-17",
+              "text": "His character-Goodness"
+            },
+            {
+              "reference": "Ps 102:1-11; Jn 19:16-30",
+              "text": "The Suffering and Reproach of Calvary"
+            },
+            {
+              "reference": "Ps 102:25-27; Heb 1:10-12",
+              "text": "Messiah is the Preexistent Son"
+            },
+            {
+              "reference": "Ps 109:25; Mt 27:39",
+              "text": "Ridiculed"
+            },
+            {
+              "reference": "Ps 110:1; Mt 22:42-43",
+              "text": "Son of David"
+            },
+            {
+              "reference": "Ps 110:1; Mk 16:19",
+              "text": "To ascend to the right-hand of the Father"
+            },
+            {
+              "reference": "Ps 110:1; Mt 22:44-45",
+              "text": "David's son called Lord"
+            },
+            {
+              "reference": "Ps 110:4; Heb 6:20",
+              "text": "A priest after Melchizedek's order"
+            },
+            {
+              "reference": "Ps 112:4; Mt 9:36",
+              "text": "His character-Compassionate, Gracious, et al"
+            },
+            {
+              "reference": "Ps 118:17-18; Lk 24:5-7; 1 Cor 15:20",
+              "text": "Messiah's Resurrection assured"
+            },
+            {
+              "reference": "Ps 118:22-23; Mt 21:42-43",
+              "text": "The rejected stone is Head of the corner"
+            },
+            {
+              "reference": "Ps 118:26; Mt 21:9",
+              "text": "The Blessed One presented to Israel"
+            },
+            {
+              "reference": "Ps 118:26; Mt 21:12-15",
+              "text": "To come while Temple standing"
+            },
+            {
+              "reference": "Ps 132:11; Lk 1:32; Act 2:30",
+              "text": "The Seed of David (the fruit of His Body)"
+            },
+            {
+              "reference": "Ps 129:3; Mt 27:26",
+              "text": "He was scourged"
+            },
+            {
+              "reference": "Ps 138:1-6; Mt 2:2-6",
+              "text": "The supremacy of David's Seed amazes kings"
+            },
+            {
+              "reference": "Ps 147:3-6; Lk 4:18",
+              "text": "The earthly ministry of Christ described"
+            }
+          ]
+        },
+        {
+          "title": "Proverbs",
+          "verses": [
+            {
+              "reference": "Prov 1:23; Jn 16:7",
+              "text": "He will send the Spirit of God"
+            },
+            {
+              "reference": "Prov 8:23; Rev 13:8; 1 Pet 1:19-20",
+              "text": "Foreordained from everlasting"
+            }
+          ]
+        },
+        {
+          "title": "Song of Songs",
+          "verses": [
+            {
+              "reference": "Song 5:16; Jn 1:17",
+              "text": "The altogether lovely One"
+            }
+          ]
+        },
+        {
+          "title": "Isaiah",
+          "verses": [
+            {
+              "reference": "Is 2:3; Jn 4:25",
+              "text": "He shall teach all nations"
+            },
+            {
+              "reference": "Is 2:4; Jn 5:22",
+              "text": "He shall judge among the nations"
+            },
+            {
+              "reference": "Is 6:1; Jn 12:40-41",
+              "text": "When Isaiah saw His glory"
+            },
+            {
+              "reference": "Is 6:8; Jn 12:38-45",
+              "text": "The One Sent by God"
+            },
+            {
+              "reference": "Is 6:9-10; Mt 13:13-15",
+              "text": "Parables fall on deaf ears"
+            },
+            {
+              "reference": "Is 6:9-12; Acts 28:23-29",
+              "text": "Blinded to Christ and deaf to His words"
+            },
+            {
+              "reference": "Is 7:14; Lk 1:35",
+              "text": "To be born of a virgin"
+            },
+            {
+              "reference": "Is 7:14; Mt 1:18-23; 1 Tim 3:16",
+              "text": "To be Emmanuel-God with us"
+            },
+            {
+              "reference": "Is 8:8; Mt 28:20",
+              "text": "Called Emmanuel"
+            },
+            {
+              "reference": "Is 8:14; 1 Pet 2:8",
+              "text": "A stone of stumbling, a Rock of offense"
+            },
+            {
+              "reference": "Is 9:1-2; Mt 4:12-17",
+              "text": "His ministry to begin in Galilee"
+            },
+            {
+              "reference": "Is 9:6; Lk 1:31",
+              "text": "A child born-Humanity"
+            },
+            {
+              "reference": "Is 9:6; Lk 1:32; Jn 1:14; 1 Tim 3:16",
+              "text": "A Son given-Deity"
+            },
+            {
+              "reference": "Is 9:6; Rom 1:3-4",
+              "text": "Declared to be the Son of God with power"
+            },
+            {
+              "reference": "Is 9:6; Lk 4:22",
+              "text": "The Wonderful One, Peleh"
+            },
+            {
+              "reference": "Is 9:6; Mt 13:54",
+              "text": "The Counselor, Yaatz"
+            },
+            {
+              "reference": "Is 9:6; 1 Cor 1:24; Titus 2:3",
+              "text": "The Mighty God, El Gibor"
+            },
+            {
+              "reference": "Is 9:6; Jn 8:58; 10:30",
+              "text": "The Everlasting Father, Avi Adth"
+            },
+            {
+              "reference": "Is 9:6; Jn 16:33",
+              "text": "The Prince of Peace, Sar Shalom"
+            },
+            {
+              "reference": "Is 9:7; Lk 1:32-33",
+              "text": "To establish an everlasting kingdom"
+            },
+            {
+              "reference": "Is 9:7; Jn 5:30",
+              "text": "His Character-Just"
+            },
+            {
+              "reference": "Is 9:7; Lk 1:32-33",
+              "text": "No end to his Government, Throne, and Peace"
+            },
+            {
+              "reference": "Is 11:1; Mt 2:23",
+              "text": "Called a Nazarene-the Branch, Netzer"
+            },
+            {
+              "reference": "Is 11:1; Lk 3:23-32",
+              "text": "A rod out of Jesse-Son of Jesse"
+            },
+            {
+              "reference": "Is 11:2; Mt 3:16-17; Acts 10:38",
+              "text": "Anointed One by the Spirit"
+            },
+            {
+              "reference": "Is 11:2; Col 2:3",
+              "text": "His Character-Wisdom, Knowledge, et al"
+            },
+            {
+              "reference": "Is 11:3; Lk 6:8; Jn 2:25",
+              "text": "He would know their thoughts"
+            },
+            {
+              "reference": "Is 11:4; Acts 17:31",
+              "text": "Judge in righteousness"
+            },
+            {
+              "reference": "Is 11:4; Rev 2:16; 19:11, 15",
+              "text": "Judges with the sword of His mouth"
+            },
+            {
+              "reference": "Is 11:5; Rev 19:11",
+              "text": "Character: Righteous & Faithful"
+            },
+            {
+              "reference": "Is 11:10; Jn 12:18-21",
+              "text": "The Gentiles seek Him"
+            },
+            {
+              "reference": "Is 12:2; Mt 1:21",
+              "text": "Called Jesus-Yeshua"
+            },
+            {
+              "reference": "Is 22:22; Rev 3:7",
+              "text": "The One given all authority to govern"
+            },
+            {
+              "reference": "Is 25:8; 1 Cor 15:54",
+              "text": "The Resurrection predicted"
+            },
+            {
+              "reference": "Is 26:19; Mt 27:50-54",
+              "text": "His power of Resurrection predicted"
+            },
+            {
+              "reference": "Is 28:16; Acts 4:11-12",
+              "text": "The Messiah is the precious corner stone"
+            },
+            {
+              "reference": "Is 28:16; 1 Cor 3:11; Mt 16:18",
+              "text": "The Sure Foundation"
+            },
+            {
+              "reference": "Is 29:13; Mt 15:7-9",
+              "text": "He indicated hypocritical obedience to His Word"
+            },
+            {
+              "reference": "Is 29:14; 1 Cor 1:18-31",
+              "text": "The wise are confounded by the Word"
+            },
+            {
+              "reference": "Is 32:2; Mt 23:37",
+              "text": "A Refuge-A man shall be a hiding place"
+            },
+            {
+              "reference": "Is 35:4; Mt 1:21",
+              "text": "He will come and save you"
+            },
+            {
+              "reference": "Is 35:5-6; Mt 11:2-6",
+              "text": "To have a ministry of miracles"
+            },
+            {
+              "reference": "Is 40:3-4; Jn 1:23",
+              "text": "Preceded by forerunner"
+            },
+            {
+              "reference": "Is 40:9; Jn 1:36; 19:14",
+              "text": "\"Behold your God\""
+            },
+            {
+              "reference": "Is 40:10; Rev 22:12",
+              "text": "He will come to reward"
+            },
+            {
+              "reference": "Is 40:11; Jn 10:10-18",
+              "text": "A shepherd-compassionate life-giver"
+            },
+            {
+              "reference": "Is 42:1-4; Mt 12:18-21",
+              "text": "The Servant-as a faithful, patient redeemer"
+            },
+            {
+              "reference": "Is 42:2; Mt 11:28-30",
+              "text": "Meek and lowly"
+            },
+            {
+              "reference": "Is 42:3; Jn 4",
+              "text": "He brings hope for the hopeless"
+            },
+            {
+              "reference": "Is 42:4; Jn 12:20-26",
+              "text": "The nations shall wait on His teachings"
+            },
+            {
+              "reference": "Is 42:6; Lk 2:32",
+              "text": "The Light (salvation) of the Gentiles"
+            },
+            {
+              "reference": "Is 42:1-6; Mt 28:19-20",
+              "text": "His is a worldwide compassion"
+            },
+            {
+              "reference": "Is 42:7; Jn 9:25-38",
+              "text": "Blind eyes opened"
+            },
+            {
+              "reference": "Is 43:11; Acts 4:12",
+              "text": "He is the only Savior"
+            },
+            {
+              "reference": "Is 44:3; Jn 16:7-13",
+              "text": "He will send the Spirit of God"
+            },
+            {
+              "reference": "Is 45:21-25; Phil 3:20; Titus 2:13",
+              "text": "He is Lord and Savior"
+            },
+            {
+              "reference": "Is 45:23; Jn 5:22; Rom 14:11",
+              "text": "He will be the Judge"
+            },
+            {
+              "reference": "Is 46:9-10; Jn 13:19",
+              "text": "Declares things not yet done"
+            },
+            {
+              "reference": "Is 48:12; Jn 1:30; Rev 1:8, 17",
+              "text": "The First and the Last"
+            },
+            {
+              "reference": "Is 48:16-17; Jn 3:2",
+              "text": "He came as a Teacher"
+            },
+            {
+              "reference": "Is 49:1; Mt 1:18",
+              "text": "Called from the womb-His humanity"
+            },
+            {
+              "reference": "Is 49:5; Lk 1:31; Phil 2:7",
+              "text": "A Servant from the womb"
+            },
+            {
+              "reference": "Is 49:6; Acts 3:19-21; 15:16-17",
+              "text": "He will restore Israel"
+            },
+            {
+              "reference": "Is 49:6; Lk 2:29-32",
+              "text": "He is Salvation for Israel"
+            },
+            {
+              "reference": "Is 49:6; Jn 8:12; Acts 13:47",
+              "text": "He is the Light of the Gentiles"
+            },
+            {
+              "reference": "Is 49:6; Acts 15:7-18",
+              "text": "He is Salvation unto the ends of the earth"
+            },
+            {
+              "reference": "Is 49:7; Jn 1:11; 8:48-49; 19:14-15",
+              "text": "He is despised of the Nation"
+            },
+            {
+              "reference": "Is 50:3; Lk 23:44-45",
+              "text": "Heaven is clothed in black at His humiliation"
+            },
+            {
+              "reference": "Is 50:4; Mt 7:29; 11:28-29",
+              "text": "He is a learned counselor for the weary"
+            },
+            {
+              "reference": "Is 50:5; Mt 26:39",
+              "text": "The Servant bound willingly to obedience"
+            },
+            {
+              "reference": "Is 50:6; Mt 27:26",
+              "text": "\"I gave my back to those who struck Me\""
+            },
+            {
+              "reference": "Is 50:6; Mt 26:67",
+              "text": "He was smitten on the cheeks"
+            },
+            {
+              "reference": "Is 50:6; Mt 27:30",
+              "text": "He was spat upon"
+            },
+            {
+              "reference": "Is 52:7; Mt 5:12; 15:29; 28:16",
+              "text": "Published good tidings upon mountains"
+            },
+            {
+              "reference": "Is 52:13; Acts 1:8-11; Eph 1:19-22; Phil 2:5-9",
+              "text": "The Servant exalted"
+            },
+            {
+              "reference": "Is 52:14; Lk 18:31-34; Mt 26:67-68",
+              "text": "The Servant shockingly abused"
+            },
+            {
+              "reference": "Is 52:15; Lk 18:31-34; Mt 26:67-68",
+              "text": "Nations startled by message of the Servant"
+            },
+            {
+              "reference": "Is 52:15; Heb 9:13-14; Rev 1:5",
+              "text": "His blood shed sprinkles nations"
+            },
+            {
+              "reference": "Is 53:1; Jn 12:37-38",
+              "text": "His people would not believe Him"
+            },
+            {
+              "reference": "Is 53:2; Phil 2:6-8",
+              "text": "Appearance of an ordinary man"
+            },
+            {
+              "reference": "Is 53:3; Lk 4:28-29",
+              "text": "Despised"
+            },
+            {
+              "reference": "Is 53:3; Mt 27:21-23",
+              "text": "Rejected"
+            },
+            {
+              "reference": "Is 53:3; Mt 26:37-38; Lk 19:41; Heb 4:15",
+              "text": "Great sorrow and grief"
+            },
+            {
+              "reference": "Is 53:3; Mk 14:50-52",
+              "text": "Men hide from being associated with Him"
+            },
+            {
+              "reference": "Is 53:4; Mt 8:16-17",
+              "text": "He would have a healing ministry"
+            },
+            {
+              "reference": "Is 53:4; Mt 26:66; 27:41-43",
+              "text": "Thought to be cursed by God"
+            },
+            {
+              "reference": "Is 53:5; 2 Cor 5:21; Heb 2:9",
+              "text": "Bears penalty for mankind's iniquities"
+            },
+            {
+              "reference": "Is 53:5; Col 1:20",
+              "text": "His sacrifice provides peace between man and God"
+            },
+            {
+              "reference": "Is 53:5; 1 Pet 2:24",
+              "text": "His sacrifice would heal man of sin"
+            },
+            {
+              "reference": "Is 53:6; 1 Jn 2:2; 4:10",
+              "text": "He would be the sin-bearer for all mankind"
+            },
+            {
+              "reference": "Is 53:6; Gal 1:4",
+              "text": "God's will that He bear sin for all mankind"
+            },
+            {
+              "reference": "Is 53:7; Mt 27:27-31",
+              "text": "Oppressed and afflicted"
+            },
+            {
+              "reference": "Is 53:7; Mt 27:12-14",
+              "text": "Silent before his accusers"
+            },
+            {
+              "reference": "Is 53:7; Jn 1:29; 1 Pet 1:18-19",
+              "text": "Sacrificial lamb"
+            },
+            {
+              "reference": "Is 53:8; Mt 26:47-27:31",
+              "text": "Confined and persecuted"
+            },
+            {
+              "reference": "Is 53:8; Jn 18:13-22",
+              "text": "He would be judged"
+            },
+            {
+              "reference": "Is 53:8; Mt 27:35",
+              "text": "Killed"
+            },
+            {
+              "reference": "Is 53:8; 1 Jn 2:2",
+              "text": "Dies for the sins of the world"
+            },
+            {
+              "reference": "Is 53:9; Mt 27:57",
+              "text": "Buried in a rich man's grave"
+            },
+            {
+              "reference": "Is 53:9; Lk 23:41; Jn 18:38",
+              "text": "Innocent and had done no violence"
+            },
+            {
+              "reference": "Is 53:9; 1 Pet 2:22",
+              "text": "No deceit in his mouth"
+            },
+            {
+              "reference": "Is 53:10; Jn 18:11",
+              "text": "God's will that He die for mankind"
+            },
+            {
+              "reference": "Is 53:10; Mt 20:28; Gal 3:13",
+              "text": "An offering for sin"
+            },
+            {
+              "reference": "Is 53:10; Rom 6:9",
+              "text": "Resurrected and live forever"
+            },
+            {
+              "reference": "Is 53:10; Jn 17:1-5",
+              "text": "He would prosper"
+            },
+            {
+              "reference": "Is 53:11; Jn 12:27",
+              "text": "God fully satisfied with His suffering"
+            },
+            {
+              "reference": "Is 53:11; Rom 5:8-9, 18-19",
+              "text": "God's servant would justify man"
+            },
+            {
+              "reference": "Is 53:11; Heb 9:28",
+              "text": "The sin-bearer for all mankind"
+            },
+            {
+              "reference": "Is 53:12; Mt 28:18",
+              "text": "Exalted by God because of his sacrifice"
+            },
+            {
+              "reference": "Is 53:12; Lk 23:46",
+              "text": "He would give up his life to save mankind"
+            },
+            {
+              "reference": "Is 53:12; Mk 15:27-28",
+              "text": "Numbered with the transgressors"
+            },
+            {
+              "reference": "Is 53:12; 1 Pet 2:24",
+              "text": "Sin-bearer for all mankind"
+            },
+            {
+              "reference": "Is 53:12e; Lk 23:34; Rom 8:34",
+              "text": "Intercede to God in behalf of mankind"
+            },
+            {
+              "reference": "Is 55:3; Acts 13:34",
+              "text": "Resurrected by God"
+            },
+            {
+              "reference": "Is 55:4; Jn 18:37",
+              "text": "A witness"
+            },
+            {
+              "reference": "Is 55:4; Heb 2:10",
+              "text": "He is a leader and commander"
+            },
+            {
+              "reference": "Is 55:5; Acts 3:13",
+              "text": "God would glorify Him"
+            },
+            {
+              "reference": "Is 59:16; Mt 10:32",
+              "text": "Intercessor between man and God"
+            },
+            {
+              "reference": "Is 59:16; Jn 6:40",
+              "text": "He would come to provide salvation"
+            },
+            {
+              "reference": "Is 59:20; Lk 2:38",
+              "text": "He would come to Zion as their Redeemer"
+            },
+            {
+              "reference": "Is 60:1-3; Acts 26:23",
+              "text": "He would show light to the Gentiles"
+            },
+            {
+              "reference": "Is 61:1; Mt 3:16-17",
+              "text": "The Spirit of God upon him"
+            },
+            {
+              "reference": "Is 61:1; Lk 4:16-21",
+              "text": "The Messiah would preach the good news"
+            },
+            {
+              "reference": "Is 61:1; Jn 8:31-36",
+              "text": "Provide freedom from the bondage of sin"
+            },
+            {
+              "reference": "Is 61:1-2; Gal 4:4-5",
+              "text": "Proclaim a period of grace"
+            }
+          ]
+        },
+        {
+          "title": "Jeremiah",
+          "verses": [
+            {
+              "reference": "Jer 23:5-6; Lk 3:23-31",
+              "text": "Descendant of David"
+            },
+            {
+              "reference": "Jer 23:5-6; Jn 13:13; 1 Tim 3:16",
+              "text": "The Messiah would be both God and Man"
+            },
+            {
+              "reference": "Jer 31:22; Mt 1:18-20",
+              "text": "Born of a virgin"
+            },
+            {
+              "reference": "Jer 31:31; Mt 26:28",
+              "text": "The Messiah would be the new covenant"
+            },
+            {
+              "reference": "Jer 33:14-15; Lk 3:23-31",
+              "text": "Descendant of David"
+            }
+          ]
+        },
+        {
+          "title": "Ezekiel",
+          "verses": [
+            {
+              "reference": "Ezek 34:23-24; Mt 1:1",
+              "text": "Descendant of David"
+            },
+            {
+              "reference": "Ezek 37:24-25; Lk 1:31-33",
+              "text": "Descendant of David"
+            }
+          ]
+        },
+        {
+          "title": "Daniel",
+          "verses": [
+            {
+              "reference": "Dan 2:44-45; Mt 21:44",
+              "text": "The Stone that shall break the kingdoms"
+            },
+            {
+              "reference": "Dan 7:13-14; Acts 1:9-11",
+              "text": "He would ascend into heaven"
+            },
+            {
+              "reference": "Dan 7:13-14; Eph 1:20-22",
+              "text": "Highly exalted"
+            },
+            {
+              "reference": "Dan 7:13-14; Lk 1:31-33",
+              "text": "His dominion would be everlasting"
+            },
+            {
+              "reference": "Dan 9:24; Gal 1:3-5",
+              "text": "To make an end to sins"
+            },
+            {
+              "reference": "Dan 9:24; Rom 5:10; 2 Cor 5:18-21",
+              "text": "To make reconciliation for iniquity"
+            },
+            {
+              "reference": "Dan 9:24; Lk 1:35",
+              "text": "He would be holy"
+            },
+            {
+              "reference": "Dan 9:25; Jn 12:12-13",
+              "text": "His announcement"
+            },
+            {
+              "reference": "Dan 9:26; Mt 16:21; 21:38-39",
+              "text": "Cut off"
+            },
+            {
+              "reference": "Dan 9:26; Heb 2:9",
+              "text": "Die for the sins of the world"
+            },
+            {
+              "reference": "Dan 9:26; Mt 27:50-51",
+              "text": "Killed before the destruction of the temple"
+            },
+            {
+              "reference": "Dan 10:5-6; Rev 1:13-16",
+              "text": "Messiah in a glorified state"
+            }
+          ]
+        },
+        {
+          "title": "Hosea",
+          "verses": [
+            {
+              "reference": "Hos 11:1; Mt 2:15",
+              "text": "He would be called out of Egypt"
+            },
+            {
+              "reference": "Hos 13:14; 1 Cor 15:55-57",
+              "text": "He would defeat death"
+            }
+          ]
+        },
+        {
+          "title": "Joel",
+          "verses": [
+            {
+              "reference": "Joel 2:32; Rom 10:9-13",
+              "text": "Offer salvation to all mankind"
+            }
+          ]
+        },
+        {
+          "title": "Jonah",
+          "verses": [
+            {
+              "reference": "Jon 1:17; Mt 12:40; 16:4",
+              "text": "Death and resurrection of Christ"
+            }
+          ]
+        },
+        {
+          "title": "Micah",
+          "verses": [
+            {
+              "reference": "Mi 5:2; Mt 2:1-6",
+              "text": "Born in Bethlehem"
+            },
+            {
+              "reference": "Mi 5:2; Lk 1:33",
+              "text": "Ruler in Israel"
+            },
+            {
+              "reference": "Mi 5:2; Jn 8:58",
+              "text": "From everlasting"
+            }
+          ]
+        },
+        {
+          "title": "Haggai",
+          "verses": [
+            {
+              "reference": "Hag 2:6-9; Lk 2:27-32",
+              "text": "He would visit the second Temple"
+            },
+            {
+              "reference": "Hag 2:23; Lk 2:27-32",
+              "text": "Descendant of Zerubbabel"
+            }
+          ]
+        },
+        {
+          "title": "Zechariah",
+          "verses": [
+            {
+              "reference": "Zech 3:8; Jn 17:4",
+              "text": "God's servant"
+            },
+            {
+              "reference": "Zech 6:12-13; Heb 8:1",
+              "text": "Priest and King"
+            },
+            {
+              "reference": "Zech 9:9; Mt 21:8-10",
+              "text": "Greeted with rejoicing in Jerusalem"
+            },
+            {
+              "reference": "Zech 9:9; Jn 12:12-13",
+              "text": "Beheld as King"
+            },
+            {
+              "reference": "Zech 9:9; Jn 5:30",
+              "text": "The Messiah would be just"
+            },
+            {
+              "reference": "Zech 9:9; Lk 19:10",
+              "text": "The Messiah would bring salvation"
+            },
+            {
+              "reference": "Zech 9:9e; Mt 11:29",
+              "text": "The Messiah would be humble"
+            },
+            {
+              "reference": "Zech 9:9f; Mt 21:6-9",
+              "text": "Presented to Jerusalem riding on a donkey"
+            },
+            {
+              "reference": "Zech 10:4; Eph 2:20",
+              "text": "The cornerstone"
+            },
+            {
+              "reference": "Zech 11:4-6; Mt 23:1-4",
+              "text": "At His coming, Israel to have unfit leaders"
+            },
+            {
+              "reference": "Zech 11:4-6; Lk 19:41-44",
+              "text": "Rejection causes God to remove His protection"
+            },
+            {
+              "reference": "Zech 11:4-6; Jn 19:13-15",
+              "text": "Rejected in favor of another king"
+            },
+            {
+              "reference": "Zech 11:7; Mt 9:35-36",
+              "text": "Ministry to \"poor,\" the believing remnant"
+            },
+            {
+              "reference": "Zech 11:8; Mt 23:33",
+              "text": "Unbelief forces Messiah to reject them"
+            },
+            {
+              "reference": "Zech 11:8; Mt 27:20",
+              "text": "Despised"
+            },
+            {
+              "reference": "Zech 11:9; Mt 13:10-11",
+              "text": "Stops ministering to those who rejected Him"
+            },
+            {
+              "reference": "Zech 11:10-11; Lk 19:41-44",
+              "text": "Rejection causes God to remove protection"
+            },
+            {
+              "reference": "Zech 11:10-11; Jn 14:7",
+              "text": "The Messiah would be God"
+            },
+            {
+              "reference": "Zech 11:12-13; Mt 26:14-15",
+              "text": "Betrayed for thirty pieces of silver"
+            },
+            {
+              "reference": "Zech 11:12-13; Mt 26:14-15",
+              "text": "Rejected"
+            },
+            {
+              "reference": "Zech 11:12-13; Mt 27:3-5",
+              "text": "Thirty pieces of silver cast in the house of the Lord"
+            },
+            {
+              "reference": "Zech 11:12-13; Jn 12:45",
+              "text": "The Messiah would be God"
+            },
+            {
+              "reference": "Zech 12:10; Jn 19:34-37",
+              "text": "The Messiah's body would be pierced"
+            },
+            {
+              "reference": "Zech 12:10; Jn 10:30",
+              "text": "The Messiah would be both God and man"
+            },
+            {
+              "reference": "Zech 12:10; Jn 1:11",
+              "text": "The Messiah would be rejected"
+            },
+            {
+              "reference": "Zech 13:7; Jn 18:11",
+              "text": "God's will He die for mankind"
+            },
+            {
+              "reference": "Zech 13:7; Mk 14:27",
+              "text": "A violent death"
+            },
+            {
+              "reference": "Zech 13:7; Jn 14:9",
+              "text": "Both God and man"
+            },
+            {
+              "reference": "Zech 13:7; Mt 26:31-56",
+              "text": "Israel scattered as a result of rejecting Him"
+            },
+            {
+              "reference": "Zech 14:4; Acts 1:11-12",
+              "text": "He would return to the Mt. of Olives"
+            }
+          ]
+        },
+        {
+          "title": "Malachi",
+          "verses": [
+            {
+              "reference": "Mal 3:1; Mk 1:1-8",
+              "text": "Messenger to prepare the way for Messiah"
+            },
+            {
+              "reference": "Mal 3:1; Mk 11:15-16",
+              "text": "Sudden appearance at the temple"
+            },
+            {
+              "reference": "Mal 3:1; Lk 4:43",
+              "text": "Messenger of the new covenant"
+            },
+            {
+              "reference": "Mal 4:5; Mt 3:1-3; 11:10-14; 17:11-13",
+              "text": "Forerunner in spirit of Elijah"
+            },
+            {
+              "reference": "Mal 4:6; Lk 1:16-17",
+              "text": "Forerunner would turn many to righteousness"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "second-coming-unknown",
       "name": "Time of Second Coming Unknown",
       "group": "Eschatology",
       "verses": [
-        { "reference": "Mt 24:44", "text": "be prepared, Jesus coming at unexpected hour" },
-        { "reference": "Mt 25:13", "text": "stay awake, you know neither the day nor hour" },
-        { "reference": "Mk 13:35-37", "text": "watch, unknown when lord of house coming" },
-        { "reference": "Lk 12:46", "text": "master will come at unexpected day and hour" },
-        { "reference": "1 Thess 5:2-3", "text": "day of Lord will come like a thief in night" },
-        { "reference": "2 Pet 3:9-10", "text": "day of Lord will come like a thief" },
-        { "reference": "Rev 3:3", "text": "if not watchful, will come like a thief" },
-        { "reference": "Mt 24:36", "text": "no one but Father alone knows the day and hour" }
+        {
+          "reference": "Mt 24:44",
+          "text": "be prepared, Jesus coming at unexpected hour"
+        },
+        {
+          "reference": "Mt 25:13",
+          "text": "stay awake, you know neither the day nor hour"
+        },
+        {
+          "reference": "Mk 13:35-37",
+          "text": "watch, unknown when lord of house coming"
+        },
+        {
+          "reference": "Lk 12:46",
+          "text": "master will come at unexpected day and hour"
+        },
+        {
+          "reference": "1 Thess 5:2-3",
+          "text": "day of Lord will come like a thief in night"
+        },
+        {
+          "reference": "2 Pet 3:9-10",
+          "text": "day of Lord will come like a thief"
+        },
+        {
+          "reference": "Rev 3:3",
+          "text": "if not watchful, will come like a thief"
+        },
+        {
+          "reference": "Mt 24:36",
+          "text": "no one but Father alone knows the day and hour"
+        }
       ],
       "fatherQuotes": []
     },
@@ -484,13 +2649,34 @@
       "name": "Holy Spirit: A Person, Not a Force",
       "group": "Theology Proper",
       "verses": [
-        { "reference": "Jn 14:26", "text": "'He will teach you all things'" },
-        { "reference": "Acts 8:29", "text": "'And the Spirit said to Philip, Go up…'" },
-        { "reference": "Acts 13:2", "text": "'Holy Spirit said, Set apart for me…'" },
-        { "reference": "Rom 8:27", "text": "'Spirit intercedes for the saints…'" },
-        { "reference": "1 Cor 2:11", "text": "no one understands thought of God, but Spirit" },
-        { "reference": "1 Cor 12:11", "text": "Spirit apportions to each as He wills" },
-        { "reference": "Eph 4:30", "text": "'do not grieve the Holy Spirit of God…'" }
+        {
+          "reference": "Jn 14:26",
+          "text": "'He will teach you all things'"
+        },
+        {
+          "reference": "Acts 8:29",
+          "text": "'And the Spirit said to Philip, Go up…'"
+        },
+        {
+          "reference": "Acts 13:2",
+          "text": "'Holy Spirit said, Set apart for me…'"
+        },
+        {
+          "reference": "Rom 8:27",
+          "text": "'Spirit intercedes for the saints…'"
+        },
+        {
+          "reference": "1 Cor 2:11",
+          "text": "no one understands thought of God, but Spirit"
+        },
+        {
+          "reference": "1 Cor 12:11",
+          "text": "Spirit apportions to each as He wills"
+        },
+        {
+          "reference": "Eph 4:30",
+          "text": "'do not grieve the Holy Spirit of God…'"
+        }
       ],
       "fatherQuotes": []
     },
@@ -499,9 +2685,18 @@
       "name": "Mary",
       "group": "Mariology",
       "verses": [
-        { "reference": "Lk 1:28, 30", "text": "angel: 'full of grace, found favor with God'" },
-        { "reference": "Lk 1:42", "text": "Elizabeth: 'most blessed among women'" },
-        { "reference": "Lk 1:48", "text": "Mary: 'all generations will call me blessed'" }
+        {
+          "reference": "Lk 1:28, 30",
+          "text": "angel: 'full of grace, found favor with God'"
+        },
+        {
+          "reference": "Lk 1:42",
+          "text": "Elizabeth: 'most blessed among women'"
+        },
+        {
+          "reference": "Lk 1:48",
+          "text": "Mary: 'all generations will call me blessed'"
+        }
       ],
       "fatherQuotes": []
     },
@@ -510,10 +2705,22 @@
       "name": "Mother of God",
       "group": "Mariology",
       "verses": [
-        { "reference": "Lk 1:43", "text": "Elizabeth calls Mary 'mother of my Lord' = God" },
-        { "reference": "Mt 1:23", "text": "virgin bear a son, Emmanuel = 'God is with us'" },
-        { "reference": "Lk 1:35", "text": "child born will be called Holy, the Son of God" },
-        { "reference": "Gal 4:4", "text": "God sent His Son, born of a woman" }
+        {
+          "reference": "Lk 1:43",
+          "text": "Elizabeth calls Mary 'mother of my Lord' = God"
+        },
+        {
+          "reference": "Mt 1:23",
+          "text": "virgin bear a son, Emmanuel = 'God is with us'"
+        },
+        {
+          "reference": "Lk 1:35",
+          "text": "child born will be called Holy, the Son of God"
+        },
+        {
+          "reference": "Gal 4:4",
+          "text": "God sent His Son, born of a woman"
+        }
       ],
       "fatherQuotes": []
     },
@@ -522,13 +2729,34 @@
       "name": "Assumption of Mary",
       "group": "Mariology",
       "verses": [
-        { "reference": "Gen 5:24 (Heb 11:5)", "text": "Enoch taken to heaven without dying" },
-        { "reference": "2 Kings 2:11", "text": "Elijah assumed into heaven in a fiery chariot" },
-        { "reference": "Mt 27:52", "text": "many saints who had fallen asleep were raised" },
-        { "reference": "1 Thess 4:17", "text": "caught up to meet the Lord in the air" },
-        { "reference": "1 Cor 15:52", "text": "we shall be instantly changed at the last trumpet" },
-        { "reference": "Rom 6:23", "text": "for the wages of sin is death" },
-        { "reference": "Rev 11:19–12:1", "text": "ark in heaven = woman clothed with sun" }
+        {
+          "reference": "Gen 5:24 (Heb 11:5)",
+          "text": "Enoch taken to heaven without dying"
+        },
+        {
+          "reference": "2 Kings 2:11",
+          "text": "Elijah assumed into heaven in a fiery chariot"
+        },
+        {
+          "reference": "Mt 27:52",
+          "text": "many saints who had fallen asleep were raised"
+        },
+        {
+          "reference": "1 Thess 4:17",
+          "text": "caught up to meet the Lord in the air"
+        },
+        {
+          "reference": "1 Cor 15:52",
+          "text": "we shall be instantly changed at the last trumpet"
+        },
+        {
+          "reference": "Rom 6:23",
+          "text": "for the wages of sin is death"
+        },
+        {
+          "reference": "Rev 11:19–12:1",
+          "text": "ark in heaven = woman clothed with sun"
+        }
       ],
       "fatherQuotes": []
     },
@@ -537,13 +2765,36 @@
       "name": "Immaculate Conception",
       "group": "Mariology",
       "verses": [
-        { "reference": "Lk 1:28", "text": "hail full of grace [highly favored] Lord is with you" },
-        { "reference": "Lk 1:30", "text": "you have found favor with God" },
-        { "reference": "Lk 1:37", "text": "for with God nothing shall be impossible" },
-        { "reference": "Gn 3:15", "text": "complete enmity between woman and Satan, sin" },
-        { "reference": "Ex 25:11-21", "text": "ark made of purest gold for God's word" },
-        { "reference": "Rom 3:23", "text": "all have sinned and are deprived of God's glory [quoting Psalm 14 where 'all' has explicit exceptions]", "isObjVerse": true },
-        { "reference": "Lk 1:47", "text": "my spirit rejoices in God my Savior [a preventative saving from sin, like being prevented from falling into a pit]", "isObjVerse": true }
+        {
+          "reference": "Lk 1:28",
+          "text": "hail full of grace [highly favored] Lord is with you"
+        },
+        {
+          "reference": "Lk 1:30",
+          "text": "you have found favor with God"
+        },
+        {
+          "reference": "Lk 1:37",
+          "text": "for with God nothing shall be impossible"
+        },
+        {
+          "reference": "Gn 3:15",
+          "text": "complete enmity between woman and Satan, sin"
+        },
+        {
+          "reference": "Ex 25:11-21",
+          "text": "ark made of purest gold for God's word"
+        },
+        {
+          "reference": "Rom 3:23",
+          "text": "all have sinned and are deprived of God's glory [quoting Psalm 14 where 'all' has explicit exceptions]",
+          "isObjVerse": true
+        },
+        {
+          "reference": "Lk 1:47",
+          "text": "my spirit rejoices in God my Savior [a preventative saving from sin, like being prevented from falling into a pit]",
+          "isObjVerse": true
+        }
       ],
       "fatherQuotes": []
     },
@@ -552,16 +2803,48 @@
       "name": "Perpetual Virginity of Mary",
       "group": "Mariology",
       "verses": [
-        { "reference": "Lk 1:34", "text": "how can this be, since I do not know man" },
-        { "reference": "Lk 2:41-51", "text": "age 12, Jesus evidently only son of Mary" },
-        { "reference": "Mt 13:55-56", "text": "brothers James, Joseph, Simon and Jude [these are cousins, not uterine brothers]", "isObjVerse": true },
-        { "reference": "Mt 27:56", "text": "Mary the mother of James and Joseph is also Jn 19:25 Mary the wife of Clopas" },
-        { "reference": "Jn 19:26", "text": "entrusted Mary to John, not a younger sibling" },
-        { "reference": "Jn 7:3-4", "text": "brothers advise like elders: 'go to Judea, manifest self'" },
-        { "reference": "Mk 3:21", "text": "set out to seize him, 'he is out of his mind'" },
-        { "reference": "Mt 1:25", "text": "'Joseph knew her not until she bore first-born' — 'until' does not imply afterwards (see Mt 28:20; 1 Tim 4:13; 1 Cor 15:25; Lk 1:80)", "isObjVerse": true },
-        { "reference": "Ex 13:2; Nb 3:12", "text": "consecrate first-born that opens womb — legal term, not implying other children" },
-        { "reference": "Ex 34:20", "text": "first-born among your sons you shall redeem" }
+        {
+          "reference": "Lk 1:34",
+          "text": "how can this be, since I do not know man"
+        },
+        {
+          "reference": "Lk 2:41-51",
+          "text": "age 12, Jesus evidently only son of Mary"
+        },
+        {
+          "reference": "Mt 13:55-56",
+          "text": "brothers James, Joseph, Simon and Jude [these are cousins, not uterine brothers]",
+          "isObjVerse": true
+        },
+        {
+          "reference": "Mt 27:56",
+          "text": "Mary the mother of James and Joseph is also Jn 19:25 Mary the wife of Clopas"
+        },
+        {
+          "reference": "Jn 19:26",
+          "text": "entrusted Mary to John, not a younger sibling"
+        },
+        {
+          "reference": "Jn 7:3-4",
+          "text": "brothers advise like elders: 'go to Judea, manifest self'"
+        },
+        {
+          "reference": "Mk 3:21",
+          "text": "set out to seize him, 'he is out of his mind'"
+        },
+        {
+          "reference": "Mt 1:25",
+          "text": "'Joseph knew her not until she bore first-born' — 'until' does not imply afterwards (see Mt 28:20; 1 Tim 4:13; 1 Cor 15:25; Lk 1:80)",
+          "isObjVerse": true
+        },
+        {
+          "reference": "Ex 13:2; Nb 3:12",
+          "text": "consecrate first-born that opens womb — legal term, not implying other children"
+        },
+        {
+          "reference": "Ex 34:20",
+          "text": "first-born among your sons you shall redeem"
+        }
       ],
       "fatherQuotes": []
     },
@@ -570,11 +2853,27 @@
       "name": "Repetitious Prayer",
       "group": "Prayer & Worship",
       "verses": [
-        { "reference": "Mt 6:7", "text": "do not babble like pagans with their many words", "isObjVerse": true },
-        { "reference": "1 Kgs 18:25-29", "text": "example of vain repetition: call Baal for hours" },
-        { "reference": "Mt 26:44", "text": "Jesus prayed a third time, saying same thing again" },
-        { "reference": "Rev 4:8", "text": "repeat day and night: 'Holy, holy, holy is the Lord'" },
-        { "reference": "1 Thess 5:17", "text": "pray without ceasing" }
+        {
+          "reference": "Mt 6:7",
+          "text": "do not babble like pagans with their many words",
+          "isObjVerse": true
+        },
+        {
+          "reference": "1 Kgs 18:25-29",
+          "text": "example of vain repetition: call Baal for hours"
+        },
+        {
+          "reference": "Mt 26:44",
+          "text": "Jesus prayed a third time, saying same thing again"
+        },
+        {
+          "reference": "Rev 4:8",
+          "text": "repeat day and night: 'Holy, holy, holy is the Lord'"
+        },
+        {
+          "reference": "1 Thess 5:17",
+          "text": "pray without ceasing"
+        }
       ],
       "fatherQuotes": []
     },
@@ -583,17 +2882,50 @@
       "name": "Scandals in the Church",
       "group": "Ecclesiology",
       "verses": [
-        { "reference": "Jer 32:32-35", "text": "OT leaders and priests offered child sacrifices" },
-        { "reference": "2 Kgs 23:7", "text": "OT cult prostitutes in the temple of the Lord" },
-        { "reference": "Jn 4:22", "text": "in spite of their infidelity, salvation is from Jews" },
-        { "reference": "Mk 14:43-46", "text": "Judas betrayed Jesus" },
-        { "reference": "Mk 14:66-72", "text": "Peter denied Him" },
-        { "reference": "Jn 20:24-25", "text": "Thomas refused to believe His resurrection" },
-        { "reference": "Mk 14:50", "text": "they all left him and fled in garden of Gethsemane" },
-        { "reference": "Rom 3:3-4", "text": "will their infidelity nullify fidelity of God? No!" },
-        { "reference": "2 Tim 2:13", "text": "if we are unfaithful, God remains faithful" },
-        { "reference": "Mt 13:24-30", "text": "parable of the weeds among the wheat" },
-        { "reference": "Mt 13:47-48", "text": "parable of net that collects good and bad" }
+        {
+          "reference": "Jer 32:32-35",
+          "text": "OT leaders and priests offered child sacrifices"
+        },
+        {
+          "reference": "2 Kgs 23:7",
+          "text": "OT cult prostitutes in the temple of the Lord"
+        },
+        {
+          "reference": "Jn 4:22",
+          "text": "in spite of their infidelity, salvation is from Jews"
+        },
+        {
+          "reference": "Mk 14:43-46",
+          "text": "Judas betrayed Jesus"
+        },
+        {
+          "reference": "Mk 14:66-72",
+          "text": "Peter denied Him"
+        },
+        {
+          "reference": "Jn 20:24-25",
+          "text": "Thomas refused to believe His resurrection"
+        },
+        {
+          "reference": "Mk 14:50",
+          "text": "they all left him and fled in garden of Gethsemane"
+        },
+        {
+          "reference": "Rom 3:3-4",
+          "text": "will their infidelity nullify fidelity of God? No!"
+        },
+        {
+          "reference": "2 Tim 2:13",
+          "text": "if we are unfaithful, God remains faithful"
+        },
+        {
+          "reference": "Mt 13:24-30",
+          "text": "parable of the weeds among the wheat"
+        },
+        {
+          "reference": "Mt 13:47-48",
+          "text": "parable of net that collects good and bad"
+        }
       ],
       "fatherQuotes": []
     },
@@ -602,20 +2934,62 @@
       "name": "Call No Man Father? (Mt 23:9)",
       "group": "Scripture & Tradition",
       "verses": [
-        { "reference": "Mt 19:19", "text": "Jesus confirms commandment 'Honor father and mother'" },
-        { "reference": "Mt 3:9", "text": "Jesus calls Abraham 'father'" },
-        { "reference": "Mt 5:29-30", "text": "Jesus uses hyperbole 'pluck out eye; cut off hand'" },
-        { "reference": "Acts 7:2", "text": "St. Stephen calls Jewish leaders 'fathers'" },
-        { "reference": "Acts 21:40, 22:1", "text": "St. Paul calls Jerusalem Jews 'fathers'" },
-        { "reference": "Rom 4:16-17", "text": "Abraham is called 'the father of us all'" },
-        { "reference": "1 Cor 4:14-15", "text": "Paul says, 'I became your father in Christ through gospel'" },
-        { "reference": "1 Tim 1:2", "text": "my true child in the faith" },
-        { "reference": "Tit 1:4", "text": "my true child in our common faith" },
-        { "reference": "Heb 12:7-9", "text": "we have earthly fathers to discipline us" },
-        { "reference": "Lk 14:26", "text": "if anyone comes to me without hating his father…" },
-        { "reference": "1 Thess 2:11", "text": "we treated you as a father treats his children" },
-        { "reference": "Philem 10", "text": "whose father I became in my imprisonment" },
-        { "reference": "1 Jn 2:13-14", "text": "I write to you, fathers, because you know Him" }
+        {
+          "reference": "Mt 19:19",
+          "text": "Jesus confirms commandment 'Honor father and mother'"
+        },
+        {
+          "reference": "Mt 3:9",
+          "text": "Jesus calls Abraham 'father'"
+        },
+        {
+          "reference": "Mt 5:29-30",
+          "text": "Jesus uses hyperbole 'pluck out eye; cut off hand'"
+        },
+        {
+          "reference": "Acts 7:2",
+          "text": "St. Stephen calls Jewish leaders 'fathers'"
+        },
+        {
+          "reference": "Acts 21:40, 22:1",
+          "text": "St. Paul calls Jerusalem Jews 'fathers'"
+        },
+        {
+          "reference": "Rom 4:16-17",
+          "text": "Abraham is called 'the father of us all'"
+        },
+        {
+          "reference": "1 Cor 4:14-15",
+          "text": "Paul says, 'I became your father in Christ through gospel'"
+        },
+        {
+          "reference": "1 Tim 1:2",
+          "text": "my true child in the faith"
+        },
+        {
+          "reference": "Tit 1:4",
+          "text": "my true child in our common faith"
+        },
+        {
+          "reference": "Heb 12:7-9",
+          "text": "we have earthly fathers to discipline us"
+        },
+        {
+          "reference": "Lk 14:26",
+          "text": "if anyone comes to me without hating his father…"
+        },
+        {
+          "reference": "1 Thess 2:11",
+          "text": "we treated you as a father treats his children"
+        },
+        {
+          "reference": "Philem 10",
+          "text": "whose father I became in my imprisonment"
+        },
+        {
+          "reference": "1 Jn 2:13-14",
+          "text": "I write to you, fathers, because you know Him"
+        }
       ],
       "fatherQuotes": []
     },
@@ -624,15 +2998,44 @@
       "name": "Celibacy",
       "group": "Moral Theology",
       "verses": [
-        { "reference": "1 Tim 4:1-3", "text": "forbidding marriage is a doctrine of demons", "isObjVerse": true },
-        { "reference": "1 Tim 3:2", "text": "bishop must be married only once", "isObjVerse": true },
-        { "reference": "Eph 5:21-33", "text": "marriage is good: holy symbol of Christ and Church" },
-        { "reference": "Mt 19:12", "text": "celibacy praised by Jesus, who was celibate" },
-        { "reference": "Jer 16:1-4", "text": "Jeremiah told not to take wife and have children" },
-        { "reference": "1 Cor 7:8", "text": "St. Paul was celibate" },
-        { "reference": "1 Cor 7:32-35", "text": "celibacy recommended for full-time ministers" },
-        { "reference": "2 Tim 2:3-4", "text": "no soldier gets entangled in civilian pursuits" },
-        { "reference": "1 Tim 5:9-12", "text": "pledge of celibacy taken by older widows" }
+        {
+          "reference": "1 Tim 4:1-3",
+          "text": "forbidding marriage is a doctrine of demons",
+          "isObjVerse": true
+        },
+        {
+          "reference": "1 Tim 3:2",
+          "text": "bishop must be married only once",
+          "isObjVerse": true
+        },
+        {
+          "reference": "Eph 5:21-33",
+          "text": "marriage is good: holy symbol of Christ and Church"
+        },
+        {
+          "reference": "Mt 19:12",
+          "text": "celibacy praised by Jesus, who was celibate"
+        },
+        {
+          "reference": "Jer 16:1-4",
+          "text": "Jeremiah told not to take wife and have children"
+        },
+        {
+          "reference": "1 Cor 7:8",
+          "text": "St. Paul was celibate"
+        },
+        {
+          "reference": "1 Cor 7:32-35",
+          "text": "celibacy recommended for full-time ministers"
+        },
+        {
+          "reference": "2 Tim 2:3-4",
+          "text": "no soldier gets entangled in civilian pursuits"
+        },
+        {
+          "reference": "1 Tim 5:9-12",
+          "text": "pledge of celibacy taken by older widows"
+        }
       ],
       "fatherQuotes": []
     },
@@ -641,12 +3044,31 @@
       "name": "Fasting",
       "group": "Prayer & Worship",
       "verses": [
-        { "reference": "1 Tim 4:3", "text": "forbidding foods is a doctrine of demons", "isObjVerse": true },
-        { "reference": "Mk 7:19", "text": "Christ declared all foods clean" },
-        { "reference": "1 Tim 4:4-5", "text": "everything created by God is good" },
-        { "reference": "Dan 10:3", "text": "Daniel released to eat choice foods for 3 weeks" },
-        { "reference": "Mt 9:15", "text": "Christ's followers will fast once He is gone" },
-        { "reference": "Mt 6:16-18", "text": "Jesus gave regulations concerning how to fast" }
+        {
+          "reference": "1 Tim 4:3",
+          "text": "forbidding foods is a doctrine of demons",
+          "isObjVerse": true
+        },
+        {
+          "reference": "Mk 7:19",
+          "text": "Christ declared all foods clean"
+        },
+        {
+          "reference": "1 Tim 4:4-5",
+          "text": "everything created by God is good"
+        },
+        {
+          "reference": "Dan 10:3",
+          "text": "Daniel released to eat choice foods for 3 weeks"
+        },
+        {
+          "reference": "Mt 9:15",
+          "text": "Christ's followers will fast once He is gone"
+        },
+        {
+          "reference": "Mt 6:16-18",
+          "text": "Jesus gave regulations concerning how to fast"
+        }
       ],
       "fatherQuotes": []
     },
@@ -655,21 +3077,66 @@
       "name": "Purgatory",
       "group": "Eschatology",
       "verses": [
-        { "reference": "Mt 5:48", "text": "be perfect as your heavenly Father is perfect" },
-        { "reference": "Heb 12:14", "text": "strive for that holiness without which cannot see God" },
-        { "reference": "Jam 3:2", "text": "we all fall short in many respects" },
-        { "reference": "Rev 21:27", "text": "nothing unclean shall enter heaven" },
-        { "reference": "1 Jn 5:16-17", "text": "degrees of sins distinguished" },
-        { "reference": "Jam 1:14-15", "text": "when sin reaches maturity it gives birth to death" },
-        { "reference": "2 Sam 12:13-14", "text": "David, though forgiven, still punished for sin" },
-        { "reference": "Mt 5:26", "text": "you will not be released until paid last penny" },
-        { "reference": "Mt 12:32", "text": "sin against the Holy Spirit unforgiven in this age or next" },
-        { "reference": "Mt 12:36", "text": "account for every idle word on judgment day" },
-        { "reference": "2 Macc 12:43-46", "text": "atoned for the dead to free them from sin" },
-        { "reference": "1 Cor 3:15", "text": "suffer loss, but saved as through fire" },
-        { "reference": "1 Pet 3:18-20; 4:6", "text": "Jesus preached to spirits in prison" },
-        { "reference": "2 Tim 1:16-18", "text": "Paul prays for dead friend Onesiphorus" },
-        { "reference": "1 Cor 15:29-30", "text": "Paul mentions people baptizing for the dead" }
+        {
+          "reference": "Mt 5:48",
+          "text": "be perfect as your heavenly Father is perfect"
+        },
+        {
+          "reference": "Heb 12:14",
+          "text": "strive for that holiness without which cannot see God"
+        },
+        {
+          "reference": "Jam 3:2",
+          "text": "we all fall short in many respects"
+        },
+        {
+          "reference": "Rev 21:27",
+          "text": "nothing unclean shall enter heaven"
+        },
+        {
+          "reference": "1 Jn 5:16-17",
+          "text": "degrees of sins distinguished"
+        },
+        {
+          "reference": "Jam 1:14-15",
+          "text": "when sin reaches maturity it gives birth to death"
+        },
+        {
+          "reference": "2 Sam 12:13-14",
+          "text": "David, though forgiven, still punished for sin"
+        },
+        {
+          "reference": "Mt 5:26",
+          "text": "you will not be released until paid last penny"
+        },
+        {
+          "reference": "Mt 12:32",
+          "text": "sin against the Holy Spirit unforgiven in this age or next"
+        },
+        {
+          "reference": "Mt 12:36",
+          "text": "account for every idle word on judgment day"
+        },
+        {
+          "reference": "2 Macc 12:43-46",
+          "text": "atoned for the dead to free them from sin"
+        },
+        {
+          "reference": "1 Cor 3:15",
+          "text": "suffer loss, but saved as through fire"
+        },
+        {
+          "reference": "1 Pet 3:18-20; 4:6",
+          "text": "Jesus preached to spirits in prison"
+        },
+        {
+          "reference": "2 Tim 1:16-18",
+          "text": "Paul prays for dead friend Onesiphorus"
+        },
+        {
+          "reference": "1 Cor 15:29-30",
+          "text": "Paul mentions people baptizing for the dead"
+        }
       ],
       "fatherQuotes": []
     },
@@ -678,11 +3145,26 @@
       "name": "Hell",
       "group": "Eschatology",
       "verses": [
-        { "reference": "Is 33:11, 14", "text": "who of us can live with the everlasting flames" },
-        { "reference": "Mt 25:41", "text": "depart, you accursed, into the eternal fire" },
-        { "reference": "Mt 25:46", "text": "these will go off to eternal punishment" },
-        { "reference": "Lk 3:16-17", "text": "the chaff he will burn in unquenchable fire" },
-        { "reference": "2 Thess 1:6-9", "text": "these will pay the penalty to eternal ruin" }
+        {
+          "reference": "Is 33:11, 14",
+          "text": "who of us can live with the everlasting flames"
+        },
+        {
+          "reference": "Mt 25:41",
+          "text": "depart, you accursed, into the eternal fire"
+        },
+        {
+          "reference": "Mt 25:46",
+          "text": "these will go off to eternal punishment"
+        },
+        {
+          "reference": "Lk 3:16-17",
+          "text": "the chaff he will burn in unquenchable fire"
+        },
+        {
+          "reference": "2 Thess 1:6-9",
+          "text": "these will pay the penalty to eternal ruin"
+        }
       ],
       "fatherQuotes": []
     },
@@ -691,11 +3173,26 @@
       "name": "Original Sin",
       "group": "Theology Proper",
       "verses": [
-        { "reference": "Gn 2:16-17", "text": "the day you eat of that tree, you shall die" },
-        { "reference": "Gn 3:11-19", "text": "God's punishment for eating of the tree" },
-        { "reference": "Rom 5:12-19", "text": "many become sinners through one man's sin" },
-        { "reference": "1 Cor 15:21-23", "text": "by a man came death; in Adam all die" },
-        { "reference": "Eph 2:1-3", "text": "we all once lived in the passions of our flesh" }
+        {
+          "reference": "Gn 2:16-17",
+          "text": "the day you eat of that tree, you shall die"
+        },
+        {
+          "reference": "Gn 3:11-19",
+          "text": "God's punishment for eating of the tree"
+        },
+        {
+          "reference": "Rom 5:12-19",
+          "text": "many become sinners through one man's sin"
+        },
+        {
+          "reference": "1 Cor 15:21-23",
+          "text": "by a man came death; in Adam all die"
+        },
+        {
+          "reference": "Eph 2:1-3",
+          "text": "we all once lived in the passions of our flesh"
+        }
       ],
       "fatherQuotes": []
     },
@@ -704,21 +3201,66 @@
       "name": "Infant Baptism",
       "group": "Sacraments",
       "verses": [
-        { "reference": "Jn 3:5; Mk 16:16", "text": "baptism required for entering heaven" },
-        { "reference": "1 Cor 15:21-22", "text": "in Adam all die, in Christ all made alive" },
-        { "reference": "Mk 10:14", "text": "let the children come; to such belongs the kingdom" },
-        { "reference": "Lk 18:15", "text": "people were bringing even infants to Jesus" },
-        { "reference": "Gen 17:12", "text": "eight-day-old infants shall be circumcised" },
-        { "reference": "Col 2:11-12", "text": "baptism has replaced circumcision" },
-        { "reference": "Jos 24:15", "text": "as for me and my house, we will serve the Lord" },
-        { "reference": "Mt 8:5ff", "text": "servant healed because of centurion's faith" },
-        { "reference": "Mt 15:21ff", "text": "daughter healed because of Canaanite woman's faith" },
-        { "reference": "Lk 7:1ff", "text": "just say the word, and let my servant be healed" },
-        { "reference": "Acts 2:38-39", "text": "the promise is made to you and your children" },
-        { "reference": "Acts 16:31", "text": "believe in Lord Jesus you and house will be saved" },
-        { "reference": "Acts 16:15", "text": "she was baptized, with all her household" },
-        { "reference": "Acts 16:33", "text": "he and all his family were baptized at once" },
-        { "reference": "1 Cor 1:16", "text": "I baptized the household of Stephanas" }
+        {
+          "reference": "Jn 3:5; Mk 16:16",
+          "text": "baptism required for entering heaven"
+        },
+        {
+          "reference": "1 Cor 15:21-22",
+          "text": "in Adam all die, in Christ all made alive"
+        },
+        {
+          "reference": "Mk 10:14",
+          "text": "let the children come; to such belongs the kingdom"
+        },
+        {
+          "reference": "Lk 18:15",
+          "text": "people were bringing even infants to Jesus"
+        },
+        {
+          "reference": "Gen 17:12",
+          "text": "eight-day-old infants shall be circumcised"
+        },
+        {
+          "reference": "Col 2:11-12",
+          "text": "baptism has replaced circumcision"
+        },
+        {
+          "reference": "Jos 24:15",
+          "text": "as for me and my house, we will serve the Lord"
+        },
+        {
+          "reference": "Mt 8:5ff",
+          "text": "servant healed because of centurion's faith"
+        },
+        {
+          "reference": "Mt 15:21ff",
+          "text": "daughter healed because of Canaanite woman's faith"
+        },
+        {
+          "reference": "Lk 7:1ff",
+          "text": "just say the word, and let my servant be healed"
+        },
+        {
+          "reference": "Acts 2:38-39",
+          "text": "the promise is made to you and your children"
+        },
+        {
+          "reference": "Acts 16:31",
+          "text": "believe in Lord Jesus you and house will be saved"
+        },
+        {
+          "reference": "Acts 16:15",
+          "text": "she was baptized, with all her household"
+        },
+        {
+          "reference": "Acts 16:33",
+          "text": "he and all his family were baptized at once"
+        },
+        {
+          "reference": "1 Cor 1:16",
+          "text": "I baptized the household of Stephanas"
+        }
       ],
       "fatherQuotes": [
         {
@@ -746,11 +3288,26 @@
       "name": "Confirmation",
       "group": "Sacraments",
       "verses": [
-        { "reference": "Acts 19:5-6", "text": "Paul imposed hands on baptized, they received the Holy Spirit" },
-        { "reference": "Acts 8:14-17", "text": "laid hands upon them, they received the Holy Spirit" },
-        { "reference": "2 Cor 1:21-22", "text": "put seal on us and given Holy Spirit in our hearts" },
-        { "reference": "Eph 1:13", "text": "you were sealed with the promised Holy Spirit" },
-        { "reference": "Heb 6:2", "text": "instruction about baptism and laying on of hands" }
+        {
+          "reference": "Acts 19:5-6",
+          "text": "Paul imposed hands on baptized, they received the Holy Spirit"
+        },
+        {
+          "reference": "Acts 8:14-17",
+          "text": "laid hands upon them, they received the Holy Spirit"
+        },
+        {
+          "reference": "2 Cor 1:21-22",
+          "text": "put seal on us and given Holy Spirit in our hearts"
+        },
+        {
+          "reference": "Eph 1:13",
+          "text": "you were sealed with the promised Holy Spirit"
+        },
+        {
+          "reference": "Heb 6:2",
+          "text": "instruction about baptism and laying on of hands"
+        }
       ],
       "fatherQuotes": []
     },
@@ -759,14 +3316,38 @@
       "name": "Confession",
       "group": "Sacraments",
       "verses": [
-        { "reference": "Mk 9:2-8", "text": "Son of Man has authority to forgive sins" },
-        { "reference": "Jn 20:23", "text": "whose sins you forgive/retain, they are forgiven/retained" },
-        { "reference": "Jn 20:22", "text": "breathed on them, 'receive Holy Spirit' (recall Gn 2:1)" },
-        { "reference": "2 Cor 5:17-20", "text": "given us the ministry of reconciliation" },
-        { "reference": "James 5:13-15", "text": "prayer of presbyters forgives sin" },
-        { "reference": "Jam 5:16", "text": "confess your sins to one another" },
-        { "reference": "Mt 18:18", "text": "whatever you bind and loose on earth, so it is in heaven" },
-        { "reference": "1 Jn 5:16", "text": "there is sin that is not deadly" }
+        {
+          "reference": "Mk 9:2-8",
+          "text": "Son of Man has authority to forgive sins"
+        },
+        {
+          "reference": "Jn 20:23",
+          "text": "whose sins you forgive/retain, they are forgiven/retained"
+        },
+        {
+          "reference": "Jn 20:22",
+          "text": "breathed on them, 'receive Holy Spirit' (recall Gn 2:1)"
+        },
+        {
+          "reference": "2 Cor 5:17-20",
+          "text": "given us the ministry of reconciliation"
+        },
+        {
+          "reference": "James 5:13-15",
+          "text": "prayer of presbyters forgives sin"
+        },
+        {
+          "reference": "Jam 5:16",
+          "text": "confess your sins to one another"
+        },
+        {
+          "reference": "Mt 18:18",
+          "text": "whatever you bind and loose on earth, so it is in heaven"
+        },
+        {
+          "reference": "1 Jn 5:16",
+          "text": "there is sin that is not deadly"
+        }
       ],
       "fatherQuotes": []
     },
@@ -775,8 +3356,14 @@
       "name": "Anointing of the Sick",
       "group": "Sacraments",
       "verses": [
-        { "reference": "Mk 6:12-13", "text": "they anointed with oil many sick people, cured them" },
-        { "reference": "Jam 5:14-15", "text": "presbyters pray over sick, anoint, and sins forgiven" }
+        {
+          "reference": "Mk 6:12-13",
+          "text": "they anointed with oil many sick people, cured them"
+        },
+        {
+          "reference": "Jam 5:14-15",
+          "text": "presbyters pray over sick, anoint, and sins forgiven"
+        }
       ],
       "fatherQuotes": []
     },
@@ -785,15 +3372,42 @@
       "name": "Holy Orders",
       "group": "Sacraments",
       "verses": [
-        { "reference": "Acts 20:28", "text": "Holy Spirit appoints men as bishops to shepherd Church" },
-        { "reference": "Lk 22:19", "text": "do this in memory of me" },
-        { "reference": "Jn 20:22", "text": "as Father sent me, I send you… receive Holy Spirit" },
-        { "reference": "Acts 6:6", "text": "the apostles who prayed and laid hands on them" },
-        { "reference": "Acts 13:3", "text": "they laid hands on them and sent them off" },
-        { "reference": "Acts 14:22", "text": "they appointed presbyters in each church" },
-        { "reference": "1 Tim 4:14", "text": "gift conferred with the laying on of hands of presbyterate" },
-        { "reference": "2 Tim 1:6", "text": "gift of God conferred with the laying on of hands" },
-        { "reference": "Tit 1:5", "text": "appoint presbyters in every town, as I directed" }
+        {
+          "reference": "Acts 20:28",
+          "text": "Holy Spirit appoints men as bishops to shepherd Church"
+        },
+        {
+          "reference": "Lk 22:19",
+          "text": "do this in memory of me"
+        },
+        {
+          "reference": "Jn 20:22",
+          "text": "as Father sent me, I send you… receive Holy Spirit"
+        },
+        {
+          "reference": "Acts 6:6",
+          "text": "the apostles who prayed and laid hands on them"
+        },
+        {
+          "reference": "Acts 13:3",
+          "text": "they laid hands on them and sent them off"
+        },
+        {
+          "reference": "Acts 14:22",
+          "text": "they appointed presbyters in each church"
+        },
+        {
+          "reference": "1 Tim 4:14",
+          "text": "gift conferred with the laying on of hands of presbyterate"
+        },
+        {
+          "reference": "2 Tim 1:6",
+          "text": "gift of God conferred with the laying on of hands"
+        },
+        {
+          "reference": "Tit 1:5",
+          "text": "appoint presbyters in every town, as I directed"
+        }
       ],
       "fatherQuotes": []
     },
@@ -802,10 +3416,22 @@
       "name": "Matrimony",
       "group": "Sacraments",
       "verses": [
-        { "reference": "Mt 19:5-6", "text": "leave father and mother, join wife, 2 become 1 flesh" },
-        { "reference": "Mk 10:7-12", "text": "what God joined together, no man separate" },
-        { "reference": "Eph 5:22-32", "text": "union of man and wife image of Christ and Church" },
-        { "reference": "Heb 13:4", "text": "let marriage be honored among all" }
+        {
+          "reference": "Mt 19:5-6",
+          "text": "leave father and mother, join wife, 2 become 1 flesh"
+        },
+        {
+          "reference": "Mk 10:7-12",
+          "text": "what God joined together, no man separate"
+        },
+        {
+          "reference": "Eph 5:22-32",
+          "text": "union of man and wife image of Christ and Church"
+        },
+        {
+          "reference": "Heb 13:4",
+          "text": "let marriage be honored among all"
+        }
       ],
       "fatherQuotes": []
     },
@@ -814,13 +3440,34 @@
       "name": "Divorce and Remarriage",
       "group": "Moral Theology",
       "verses": [
-        { "reference": "Mal 2:14-16", "text": "for I hate divorce, says the Lord" },
-        { "reference": "Mt 5:32-33", "text": "to divorce or marry divorced wife is adultery" },
-        { "reference": "Mt 19:4-6, 9", "text": "to divorce wife and remarry is adultery" },
-        { "reference": "Mk 10:11-12", "text": "if either divorces and remarries, it's adultery" },
-        { "reference": "Lk 16:18", "text": "to divorce and remarry or marry divorced is adultery" },
-        { "reference": "Rom 7:2-3", "text": "if she remarries while husband is alive, she is an adulteress" },
-        { "reference": "1 Cor 7:10-11", "text": "if the wife separates, stay single or reconcile" }
+        {
+          "reference": "Mal 2:14-16",
+          "text": "for I hate divorce, says the Lord"
+        },
+        {
+          "reference": "Mt 5:32-33",
+          "text": "to divorce or marry divorced wife is adultery"
+        },
+        {
+          "reference": "Mt 19:4-6, 9",
+          "text": "to divorce wife and remarry is adultery"
+        },
+        {
+          "reference": "Mk 10:11-12",
+          "text": "if either divorces and remarries, it's adultery"
+        },
+        {
+          "reference": "Lk 16:18",
+          "text": "to divorce and remarry or marry divorced is adultery"
+        },
+        {
+          "reference": "Rom 7:2-3",
+          "text": "if she remarries while husband is alive, she is an adulteress"
+        },
+        {
+          "reference": "1 Cor 7:10-11",
+          "text": "if the wife separates, stay single or reconcile"
+        }
       ],
       "fatherQuotes": []
     },
@@ -829,28 +3476,94 @@
       "name": "Contraception",
       "group": "Moral Theology",
       "verses": [
-        { "reference": "Gen 1:27-28 (Gn 9:1; 35:11)", "text": "be fruitful and multiply" },
-        { "reference": "Ps 127:3-5", "text": "children gift from God, blessed is a full quiver" },
-        { "reference": "1 Chr 25:5", "text": "God gave 14 sons and 3 daughters to exalt him" },
-        { "reference": "1 Chr 26:4-5", "text": "God indeed blessed Obed-edom with 8 sons" },
-        { "reference": "Hos 9:10-17", "text": "Israel is punished with childlessness" },
-        { "reference": "Ex 23:25-26", "text": "blessings promised for no miscarriages, barrenness" },
-        { "reference": "Dt 7:13-14", "text": "you will be blessed: no male or female barrenness" },
-        { "reference": "Gen 38:9-10", "text": "Onan killed for spilling his seed on the ground" },
-        { "reference": "Dt 25:5-10", "text": "penalty for defying Levirate law: not death" },
-        { "reference": "Lv 20:13", "text": "if man lies with man, put to death (wasting seed)" },
-        { "reference": "Lv 20:15", "text": "if man lies with animal, put to death (sterile sex)" },
-        { "reference": "Lv 20:16", "text": "woman lies with animal, put to death (sterile sex)" },
-        { "reference": "Lv 21:17-20", "text": "crushed testicles is called a defect and blemish" },
-        { "reference": "Dt 23:1", "text": "no one who is castrated shall enter the assembly" },
-        { "reference": "Dt 25:11-12", "text": "punishment for potential damage to genitals" },
-        { "reference": "Rom 1:25-27", "text": "natural function of intercourse is procreation" },
-        { "reference": "1 Tim 2:11-15", "text": "women saved through bearing children" },
-        { "reference": "Acts 5:1-11", "text": "Ananias/Sapphira slain withholding part of gift" },
-        { "reference": "Gal 6:7", "text": "God is not mocked, accepting pleasure, denying fruit" },
-        { "reference": "Mt 21:19, Mk 11:14", "text": "Jesus cursed fruitless fig tree" },
-        { "reference": "Gal 5:20, Rv 9:21, 21:5", "text": "Greek pharmakeia — abortifacient potions" },
-        { "reference": "1 Cor 6:19-20", "text": "body temple of Holy Spirit, glorify God in body" }
+        {
+          "reference": "Gen 1:27-28 (Gn 9:1; 35:11)",
+          "text": "be fruitful and multiply"
+        },
+        {
+          "reference": "Ps 127:3-5",
+          "text": "children gift from God, blessed is a full quiver"
+        },
+        {
+          "reference": "1 Chr 25:5",
+          "text": "God gave 14 sons and 3 daughters to exalt him"
+        },
+        {
+          "reference": "1 Chr 26:4-5",
+          "text": "God indeed blessed Obed-edom with 8 sons"
+        },
+        {
+          "reference": "Hos 9:10-17",
+          "text": "Israel is punished with childlessness"
+        },
+        {
+          "reference": "Ex 23:25-26",
+          "text": "blessings promised for no miscarriages, barrenness"
+        },
+        {
+          "reference": "Dt 7:13-14",
+          "text": "you will be blessed: no male or female barrenness"
+        },
+        {
+          "reference": "Gen 38:9-10",
+          "text": "Onan killed for spilling his seed on the ground"
+        },
+        {
+          "reference": "Dt 25:5-10",
+          "text": "penalty for defying Levirate law: not death"
+        },
+        {
+          "reference": "Lv 20:13",
+          "text": "if man lies with man, put to death (wasting seed)"
+        },
+        {
+          "reference": "Lv 20:15",
+          "text": "if man lies with animal, put to death (sterile sex)"
+        },
+        {
+          "reference": "Lv 20:16",
+          "text": "woman lies with animal, put to death (sterile sex)"
+        },
+        {
+          "reference": "Lv 21:17-20",
+          "text": "crushed testicles is called a defect and blemish"
+        },
+        {
+          "reference": "Dt 23:1",
+          "text": "no one who is castrated shall enter the assembly"
+        },
+        {
+          "reference": "Dt 25:11-12",
+          "text": "punishment for potential damage to genitals"
+        },
+        {
+          "reference": "Rom 1:25-27",
+          "text": "natural function of intercourse is procreation"
+        },
+        {
+          "reference": "1 Tim 2:11-15",
+          "text": "women saved through bearing children"
+        },
+        {
+          "reference": "Acts 5:1-11",
+          "text": "Ananias/Sapphira slain withholding part of gift"
+        },
+        {
+          "reference": "Gal 6:7",
+          "text": "God is not mocked, accepting pleasure, denying fruit"
+        },
+        {
+          "reference": "Mt 21:19, Mk 11:14",
+          "text": "Jesus cursed fruitless fig tree"
+        },
+        {
+          "reference": "Gal 5:20, Rv 9:21, 21:5",
+          "text": "Greek pharmakeia — abortifacient potions"
+        },
+        {
+          "reference": "1 Cor 6:19-20",
+          "text": "body temple of Holy Spirit, glorify God in body"
+        }
       ],
       "fatherQuotes": []
     },
@@ -859,14 +3572,38 @@
       "name": "Homosexuality",
       "group": "Moral Theology",
       "verses": [
-        { "reference": "Gn 1:27", "text": "complementarity of sexes reflects God's inner unity" },
-        { "reference": "Gn 2:21-24", "text": "transmission of life through total self donation — 1 flesh" },
-        { "reference": "Gn 19", "text": "original sin deteriorates to Sodom's sin, destroyed" },
-        { "reference": "Lev 18:22", "text": "you shall not lie with a male as with a woman" },
-        { "reference": "Lev 20:13", "text": "if a man lies with a male, both shall be put to death" },
-        { "reference": "Rom 1:27", "text": "called unnatural, shameful, and a perversity" },
-        { "reference": "1 Cor 6:9", "text": "active homosexuals won't inherit kingdom of God" },
-        { "reference": "1 Tim 1:9-10", "text": "those who engage in such acts called 'sinners'" }
+        {
+          "reference": "Gn 1:27",
+          "text": "complementarity of sexes reflects God's inner unity"
+        },
+        {
+          "reference": "Gn 2:21-24",
+          "text": "transmission of life through total self donation — 1 flesh"
+        },
+        {
+          "reference": "Gn 19",
+          "text": "original sin deteriorates to Sodom's sin, destroyed"
+        },
+        {
+          "reference": "Lev 18:22",
+          "text": "you shall not lie with a male as with a woman"
+        },
+        {
+          "reference": "Lev 20:13",
+          "text": "if a man lies with a male, both shall be put to death"
+        },
+        {
+          "reference": "Rom 1:27",
+          "text": "called unnatural, shameful, and a perversity"
+        },
+        {
+          "reference": "1 Cor 6:9",
+          "text": "active homosexuals won't inherit kingdom of God"
+        },
+        {
+          "reference": "1 Tim 1:9-10",
+          "text": "those who engage in such acts called 'sinners'"
+        }
       ],
       "fatherQuotes": []
     },
@@ -875,17 +3612,50 @@
       "name": "Drinking Wine",
       "group": "Moral Theology",
       "verses": [
-        { "reference": "Gn 27:25", "text": "Isaac brought Jacob wine, and he drank" },
-        { "reference": "Dt 14:23-26", "text": "spend money on sheep, wine and strong drink" },
-        { "reference": "Prov 20:1", "text": "wine is a mocker, unwise to be led astray by it" },
-        { "reference": "Eccl 9:7", "text": "drink your wine with merry heart — God approves" },
-        { "reference": "Is 25:6", "text": "God will provide feast of rich foods and choice wines" },
-        { "reference": "Is 5:11", "text": "woe to those rise early and run after strong drink" },
-        { "reference": "Is 5:22", "text": "woe to those who are heroes of drinking wine" },
-        { "reference": "Lk 7:33-34", "text": "Son of Man eats and drinks, behold glutton and drunk" },
-        { "reference": "Jn 2:2-10", "text": "miracle at Cana: water turned into good wine" },
-        { "reference": "Eph 5:18", "text": "do not get drunk with wine, that is debauchery" },
-        { "reference": "1 Tim 5:23", "text": "drink a little wine for the sake of your stomach" }
+        {
+          "reference": "Gn 27:25",
+          "text": "Isaac brought Jacob wine, and he drank"
+        },
+        {
+          "reference": "Dt 14:23-26",
+          "text": "spend money on sheep, wine and strong drink"
+        },
+        {
+          "reference": "Prov 20:1",
+          "text": "wine is a mocker, unwise to be led astray by it"
+        },
+        {
+          "reference": "Eccl 9:7",
+          "text": "drink your wine with merry heart — God approves"
+        },
+        {
+          "reference": "Is 25:6",
+          "text": "God will provide feast of rich foods and choice wines"
+        },
+        {
+          "reference": "Is 5:11",
+          "text": "woe to those rise early and run after strong drink"
+        },
+        {
+          "reference": "Is 5:22",
+          "text": "woe to those who are heroes of drinking wine"
+        },
+        {
+          "reference": "Lk 7:33-34",
+          "text": "Son of Man eats and drinks, behold glutton and drunk"
+        },
+        {
+          "reference": "Jn 2:2-10",
+          "text": "miracle at Cana: water turned into good wine"
+        },
+        {
+          "reference": "Eph 5:18",
+          "text": "do not get drunk with wine, that is debauchery"
+        },
+        {
+          "reference": "1 Tim 5:23",
+          "text": "drink a little wine for the sake of your stomach"
+        }
       ],
       "fatherQuotes": []
     },
@@ -894,18 +3664,54 @@
       "name": "Communion of Saints",
       "group": "Prayer & Worship",
       "verses": [
-        { "reference": "Eph 1:22-23", "text": "He is head of the Church, which is His body" },
-        { "reference": "Eph 5:21-32", "text": "Christ is head of Church, savior of the body" },
-        { "reference": "Col 1:18, 24", "text": "He is the head of the body, the Church" },
-        { "reference": "1 Cor 12:12-27", "text": "if one suffers, all suffer; if one honored, all rejoice" },
-        { "reference": "Rom 12:5", "text": "we are one body in Christ, individually parts of one another" },
-        { "reference": "Eph 4:4", "text": "one body, one Spirit, called to one hope" },
-        { "reference": "Col 3:15", "text": "you were called in one body" },
-        { "reference": "Rom 8:35-39", "text": "death cannot separate us from Christ" },
-        { "reference": "Rom 12:10", "text": "love one another with mutual affection" },
-        { "reference": "1 Thess 5:11", "text": "encourage, build up one another" },
-        { "reference": "Gal 6:2", "text": "bear one another's burdens" },
-        { "reference": "Gal 6:10", "text": "let us do good to all, especially those in family of faith" }
+        {
+          "reference": "Eph 1:22-23",
+          "text": "He is head of the Church, which is His body"
+        },
+        {
+          "reference": "Eph 5:21-32",
+          "text": "Christ is head of Church, savior of the body"
+        },
+        {
+          "reference": "Col 1:18, 24",
+          "text": "He is the head of the body, the Church"
+        },
+        {
+          "reference": "1 Cor 12:12-27",
+          "text": "if one suffers, all suffer; if one honored, all rejoice"
+        },
+        {
+          "reference": "Rom 12:5",
+          "text": "we are one body in Christ, individually parts of one another"
+        },
+        {
+          "reference": "Eph 4:4",
+          "text": "one body, one Spirit, called to one hope"
+        },
+        {
+          "reference": "Col 3:15",
+          "text": "you were called in one body"
+        },
+        {
+          "reference": "Rom 8:35-39",
+          "text": "death cannot separate us from Christ"
+        },
+        {
+          "reference": "Rom 12:10",
+          "text": "love one another with mutual affection"
+        },
+        {
+          "reference": "1 Thess 5:11",
+          "text": "encourage, build up one another"
+        },
+        {
+          "reference": "Gal 6:2",
+          "text": "bear one another's burdens"
+        },
+        {
+          "reference": "Gal 6:10",
+          "text": "let us do good to all, especially those in family of faith"
+        }
       ],
       "fatherQuotes": []
     },
@@ -914,25 +3720,84 @@
       "name": "Intercessory Prayer to Saints",
       "group": "Prayer & Worship",
       "verses": [
-        { "reference": "Rom 15:30", "text": "join me by your prayers to God on my behalf" },
-        { "reference": "Col 4:3; 1 Thess 5:25", "text": "pray for us" },
-        { "reference": "2 Th 1:11", "text": "we always pray for you" },
-        { "reference": "2 Th 3:1", "text": "finally, brothers, pray for us" },
-        { "reference": "Eph 6:18-19", "text": "making supplication for all the saints and for me" },
-        { "reference": "Tob 12:12", "text": "angel presents Tobit and Sarah's prayer to God" },
-        { "reference": "Rev 5:8", "text": "angel offers prayers of the holy ones to God" },
-        { "reference": "Dt 18:10-11", "text": "saints dead, prayer is necromancy [objection]", "isObjVerse": true },
-        { "reference": "Mk 12:26-27", "text": "He is God of the living, not of the dead" },
-        { "reference": "Mk 9:4", "text": "Jesus seen conversing with Elijah and Moses" },
-        { "reference": "Lk 23:43", "text": "this day you will be with me in paradise" },
-        { "reference": "Rev 6:9-11", "text": "martyrs under altar want earthly vindication" },
-        { "reference": "Heb 12:1", "text": "we are surrounded by a cloud of witnesses" },
-        { "reference": "Lk 16:19-30", "text": "departed rich man intercedes for brothers" },
-        { "reference": "Rev 20:4", "text": "saw the souls of those who had been beheaded" },
-        { "reference": "Wis 3:1-6", "text": "the souls of the just are in the hand of God" },
-        { "reference": "1 Tim 2:5", "text": "'One mediator between God and man' [objection]", "isObjVerse": true },
-        { "reference": "1 Tim 2:1-7", "text": "offer prayers, petitions for all men" },
-        { "reference": "1 Pet 2:5", "text": "be a holy priesthood to offer sacrifices through Christ" }
+        {
+          "reference": "Rom 15:30",
+          "text": "join me by your prayers to God on my behalf"
+        },
+        {
+          "reference": "Col 4:3; 1 Thess 5:25",
+          "text": "pray for us"
+        },
+        {
+          "reference": "2 Th 1:11",
+          "text": "we always pray for you"
+        },
+        {
+          "reference": "2 Th 3:1",
+          "text": "finally, brothers, pray for us"
+        },
+        {
+          "reference": "Eph 6:18-19",
+          "text": "making supplication for all the saints and for me"
+        },
+        {
+          "reference": "Tob 12:12",
+          "text": "angel presents Tobit and Sarah's prayer to God"
+        },
+        {
+          "reference": "Rev 5:8",
+          "text": "angel offers prayers of the holy ones to God"
+        },
+        {
+          "reference": "Dt 18:10-11",
+          "text": "saints dead, prayer is necromancy [objection]",
+          "isObjVerse": true
+        },
+        {
+          "reference": "Mk 12:26-27",
+          "text": "He is God of the living, not of the dead"
+        },
+        {
+          "reference": "Mk 9:4",
+          "text": "Jesus seen conversing with Elijah and Moses"
+        },
+        {
+          "reference": "Lk 23:43",
+          "text": "this day you will be with me in paradise"
+        },
+        {
+          "reference": "Rev 6:9-11",
+          "text": "martyrs under altar want earthly vindication"
+        },
+        {
+          "reference": "Heb 12:1",
+          "text": "we are surrounded by a cloud of witnesses"
+        },
+        {
+          "reference": "Lk 16:19-30",
+          "text": "departed rich man intercedes for brothers"
+        },
+        {
+          "reference": "Rev 20:4",
+          "text": "saw the souls of those who had been beheaded"
+        },
+        {
+          "reference": "Wis 3:1-6",
+          "text": "the souls of the just are in the hand of God"
+        },
+        {
+          "reference": "1 Tim 2:5",
+          "text": "'One mediator between God and man' [objection]",
+          "isObjVerse": true
+        },
+        {
+          "reference": "1 Tim 2:1-7",
+          "text": "offer prayers, petitions for all men"
+        },
+        {
+          "reference": "1 Pet 2:5",
+          "text": "be a holy priesthood to offer sacrifices through Christ"
+        }
       ],
       "fatherQuotes": []
     },
@@ -941,13 +3806,34 @@
       "name": "Veneration of Saints",
       "group": "Prayer & Worship",
       "verses": [
-        { "reference": "Jos 5:14", "text": "Joshua fell prostrate in worship before angel" },
-        { "reference": "Dan 8:17", "text": "Daniel fell prostrate in terror before Gabriel" },
-        { "reference": "Tob 12:16", "text": "Tobiah and Tobit fall to ground before Raphael" },
-        { "reference": "Mt 18:10", "text": "angels in heaven always behold face of God" },
-        { "reference": "1 Jn 3:2", "text": "we shall be like him, for we shall see him as he is" },
-        { "reference": "1 Thess 1:5-8", "text": "you became an example to all the believers" },
-        { "reference": "Heb 13:7", "text": "remember leaders, consider and imitate their faith and life" }
+        {
+          "reference": "Jos 5:14",
+          "text": "Joshua fell prostrate in worship before angel"
+        },
+        {
+          "reference": "Dan 8:17",
+          "text": "Daniel fell prostrate in terror before Gabriel"
+        },
+        {
+          "reference": "Tob 12:16",
+          "text": "Tobiah and Tobit fall to ground before Raphael"
+        },
+        {
+          "reference": "Mt 18:10",
+          "text": "angels in heaven always behold face of God"
+        },
+        {
+          "reference": "1 Jn 3:2",
+          "text": "we shall be like him, for we shall see him as he is"
+        },
+        {
+          "reference": "1 Thess 1:5-8",
+          "text": "you became an example to all the believers"
+        },
+        {
+          "reference": "Heb 13:7",
+          "text": "remember leaders, consider and imitate their faith and life"
+        }
       ],
       "fatherQuotes": []
     },
@@ -956,9 +3842,18 @@
       "name": "Relics",
       "group": "Prayer & Worship",
       "verses": [
-        { "reference": "2 Kings 13:20-21", "text": "contact with Elisha's bones restored life" },
-        { "reference": "Acts 5:15-16", "text": "Peter's shadow healed the sick" },
-        { "reference": "Acts 19:11-12", "text": "Paul's handkerchiefs healed the sick" }
+        {
+          "reference": "2 Kings 13:20-21",
+          "text": "contact with Elisha's bones restored life"
+        },
+        {
+          "reference": "Acts 5:15-16",
+          "text": "Peter's shadow healed the sick"
+        },
+        {
+          "reference": "Acts 19:11-12",
+          "text": "Paul's handkerchiefs healed the sick"
+        }
       ],
       "fatherQuotes": []
     },
@@ -967,11 +3862,27 @@
       "name": "Statues",
       "group": "Prayer & Worship",
       "verses": [
-        { "reference": "Ex 20:4-5", "text": "do not make and worship any graven images [objection — note: worshipping is forbidden, not making]", "isObjVerse": true },
-        { "reference": "Ex 25:18-19", "text": "make two cherubim of gold [God commands making sacred images]" },
-        { "reference": "Num 21:8-9", "text": "Moses made bronze serpent and put on pole" },
-        { "reference": "1 Kgs 6:23-29", "text": "temple had engraved cherubim, trees, flowers" },
-        { "reference": "1 Kgs 7:25-45", "text": "temple had bronze oxen, lions, pomegranates" }
+        {
+          "reference": "Ex 20:4-5",
+          "text": "do not make and worship any graven images [objection — note: worshipping is forbidden, not making]",
+          "isObjVerse": true
+        },
+        {
+          "reference": "Ex 25:18-19",
+          "text": "make two cherubim of gold [God commands making sacred images]"
+        },
+        {
+          "reference": "Num 21:8-9",
+          "text": "Moses made bronze serpent and put on pole"
+        },
+        {
+          "reference": "1 Kgs 6:23-29",
+          "text": "temple had engraved cherubim, trees, flowers"
+        },
+        {
+          "reference": "1 Kgs 7:25-45",
+          "text": "temple had bronze oxen, lions, pomegranates"
+        }
       ],
       "fatherQuotes": []
     }

@@ -1,0 +1,726 @@
+{
+  "books": [
+    {
+      "name": "Genesis",
+      "slug": "genesis",
+      "abbrevs": [
+        "Gen",
+        "Gn"
+      ],
+      "chapters": 50,
+      "file": "bible/genesis.json"
+    },
+    {
+      "name": "Exodus",
+      "slug": "exodus",
+      "abbrevs": [
+        "Ex",
+        "Exod"
+      ],
+      "chapters": 41,
+      "file": "bible/exodus.json"
+    },
+    {
+      "name": "Leviticus",
+      "slug": "leviticus",
+      "abbrevs": [
+        "Lev",
+        "Lv"
+      ],
+      "chapters": 27,
+      "file": "bible/leviticus.json"
+    },
+    {
+      "name": "Numbers",
+      "slug": "numbers",
+      "abbrevs": [
+        "Num",
+        "Nm"
+      ],
+      "chapters": 35,
+      "file": "bible/numbers.json"
+    },
+    {
+      "name": "Deuteronomy",
+      "slug": "deuteronomy",
+      "abbrevs": [
+        "Deut",
+        "Dt"
+      ],
+      "chapters": 35,
+      "file": "bible/deuteronomy.json"
+    },
+    {
+      "name": "Josue",
+      "slug": "josue",
+      "abbrevs": [
+        "Jos",
+        "Josh"
+      ],
+      "chapters": 25,
+      "file": "bible/josue.json"
+    },
+    {
+      "name": "Judges",
+      "slug": "judges",
+      "abbrevs": [
+        "Judg",
+        "Jgs",
+        "Jg"
+      ],
+      "chapters": 22,
+      "file": "bible/judges.json"
+    },
+    {
+      "name": "Ruth",
+      "slug": "ruth",
+      "abbrevs": [
+        "Ruth",
+        "Ru"
+      ],
+      "chapters": 4,
+      "file": "bible/ruth.json"
+    },
+    {
+      "name": "1 Kings",
+      "slug": "1-kings",
+      "abbrevs": [
+        "1 Kgs",
+        "1 Sam",
+        "1 Kg"
+      ],
+      "chapters": 22,
+      "file": "bible/1-kings.json"
+    },
+    {
+      "name": "2 Kings",
+      "slug": "2-kings",
+      "abbrevs": [
+        "2 Kgs",
+        "2 Sam",
+        "2 Kg"
+      ],
+      "chapters": 31,
+      "file": "bible/2-kings.json"
+    },
+    {
+      "name": "3 Kings",
+      "slug": "3-kings",
+      "abbrevs": [
+        "3 Kgs",
+        "1 Kings",
+        "1 Kgs"
+      ],
+      "chapters": 22,
+      "file": "bible/3-kings.json"
+    },
+    {
+      "name": "4 Kings",
+      "slug": "4-kings",
+      "abbrevs": [
+        "4 Kgs",
+        "2 Kings",
+        "2 Kgs"
+      ],
+      "chapters": 25,
+      "file": "bible/4-kings.json"
+    },
+    {
+      "name": "1 Paralipomenon",
+      "slug": "1-paralipomenon",
+      "abbrevs": [
+        "1 Par",
+        "1 Chr",
+        "1 Chron"
+      ],
+      "chapters": 29,
+      "file": "bible/1-paralipomenon.json"
+    },
+    {
+      "name": "2 Paralipomenon",
+      "slug": "2-paralipomenon",
+      "abbrevs": [
+        "2 Par",
+        "2 Chr",
+        "2 Chron"
+      ],
+      "chapters": 36,
+      "file": "bible/2-paralipomenon.json"
+    },
+    {
+      "name": "1 Esdras",
+      "slug": "1-esdras",
+      "abbrevs": [
+        "1 Esd",
+        "Ezra"
+      ],
+      "chapters": 10,
+      "file": "bible/1-esdras.json"
+    },
+    {
+      "name": "2 Esdras",
+      "slug": "2-esdras",
+      "abbrevs": [
+        "2 Esd",
+        "Neh"
+      ],
+      "chapters": 13,
+      "file": "bible/2-esdras.json"
+    },
+    {
+      "name": "Tobias",
+      "slug": "tobias",
+      "abbrevs": [
+        "Tob",
+        "Tb"
+      ],
+      "chapters": 10,
+      "file": "bible/tobias.json"
+    },
+    {
+      "name": "Judith",
+      "slug": "judith",
+      "abbrevs": [
+        "Jdt",
+        "Jth"
+      ],
+      "chapters": 14,
+      "file": "bible/judith.json"
+    },
+    {
+      "name": "Esther",
+      "slug": "esther",
+      "abbrevs": [
+        "Est",
+        "Esth"
+      ],
+      "chapters": 10,
+      "file": "bible/esther.json"
+    },
+    {
+      "name": "1 Machabees",
+      "slug": "1-machabees",
+      "abbrevs": [
+        "1 Mach",
+        "1 Mac",
+        "1 Macc"
+      ],
+      "chapters": 42,
+      "file": "bible/1-machabees.json"
+    },
+    {
+      "name": "2 Machabees",
+      "slug": "2-machabees",
+      "abbrevs": [
+        "2 Mach",
+        "2 Mac",
+        "2 Macc"
+      ],
+      "chapters": 47,
+      "file": "bible/2-machabees.json"
+    },
+    {
+      "name": "Job",
+      "slug": "job",
+      "abbrevs": [
+        "Job",
+        "Jb"
+      ],
+      "chapters": 76,
+      "file": "bible/job.json"
+    },
+    {
+      "name": "Psalms",
+      "slug": "psalms",
+      "abbrevs": [
+        "Ps",
+        "Pss",
+        "Psalm"
+      ],
+      "chapters": 34,
+      "file": "bible/psalms.json"
+    },
+    {
+      "name": "Proverbs",
+      "slug": "proverbs",
+      "abbrevs": [
+        "Prov",
+        "Prv"
+      ],
+      "chapters": 13,
+      "file": "bible/proverbs.json"
+    },
+    {
+      "name": "Ecclesiastes",
+      "slug": "ecclesiastes",
+      "abbrevs": [
+        "Eccles",
+        "Eccl",
+        "Qoh"
+      ],
+      "chapters": 8,
+      "file": "bible/ecclesiastes.json"
+    },
+    {
+      "name": "Canticle of Canticles",
+      "slug": "canticle-of-canticles",
+      "abbrevs": [
+        "Cant",
+        "Song",
+        "SS"
+      ],
+      "chapters": 4,
+      "file": "bible/canticle-of-canticles.json"
+    },
+    {
+      "name": "Wisdom",
+      "slug": "wisdom",
+      "abbrevs": [
+        "Wis",
+        "Ws"
+      ],
+      "chapters": 20,
+      "file": "bible/wisdom.json"
+    },
+    {
+      "name": "Ecclesiasticus",
+      "slug": "ecclesiasticus",
+      "abbrevs": [
+        "Ecclus",
+        "Sir"
+      ],
+      "chapters": 56,
+      "file": "bible/ecclesiasticus.json"
+    },
+    {
+      "name": "Isaias",
+      "slug": "isaias",
+      "abbrevs": [
+        "Is",
+        "Isa",
+        "Isaiah"
+      ],
+      "chapters": 41,
+      "file": "bible/isaias.json"
+    },
+    {
+      "name": "Jeremias",
+      "slug": "jeremias",
+      "abbrevs": [
+        "Jer"
+      ],
+      "chapters": 43,
+      "file": "bible/jeremias.json"
+    },
+    {
+      "name": "Lamentations",
+      "slug": "lamentations",
+      "abbrevs": [
+        "Lam"
+      ],
+      "chapters": 2,
+      "file": "bible/lamentations.json"
+    },
+    {
+      "name": "Baruch",
+      "slug": "baruch",
+      "abbrevs": [
+        "Bar"
+      ],
+      "chapters": 5,
+      "file": "bible/baruch.json"
+    },
+    {
+      "name": "Ezechiel",
+      "slug": "ezechiel",
+      "abbrevs": [
+        "Ezech",
+        "Ez",
+        "Ezek"
+      ],
+      "chapters": 14,
+      "file": "bible/ezechiel.json"
+    },
+    {
+      "name": "Daniel",
+      "slug": "daniel",
+      "abbrevs": [
+        "Dan",
+        "Dn"
+      ],
+      "chapters": 14,
+      "file": "bible/daniel.json"
+    },
+    {
+      "name": "Osee",
+      "slug": "osee",
+      "abbrevs": [
+        "Os",
+        "Hos"
+      ],
+      "chapters": 6,
+      "file": "bible/osee.json"
+    },
+    {
+      "name": "Joel",
+      "slug": "joel",
+      "abbrevs": [
+        "Joel",
+        "Jl"
+      ],
+      "chapters": 4,
+      "file": "bible/joel.json"
+    },
+    {
+      "name": "Amos",
+      "slug": "amos",
+      "abbrevs": [
+        "Amos",
+        "Am"
+      ],
+      "chapters": 7,
+      "file": "bible/amos.json"
+    },
+    {
+      "name": "Abdias",
+      "slug": "abdias",
+      "abbrevs": [
+        "Abd",
+        "Ob"
+      ],
+      "chapters": 2,
+      "file": "bible/abdias.json"
+    },
+    {
+      "name": "Jonas",
+      "slug": "jonas",
+      "abbrevs": [
+        "Jon",
+        "Jonah"
+      ],
+      "chapters": 3,
+      "file": "bible/jonas.json"
+    },
+    {
+      "name": "Micheas",
+      "slug": "micheas",
+      "abbrevs": [
+        "Mich",
+        "Mi"
+      ],
+      "chapters": 5,
+      "file": "bible/micheas.json"
+    },
+    {
+      "name": "Nahum",
+      "slug": "nahum",
+      "abbrevs": [
+        "Nah",
+        "Na"
+      ],
+      "chapters": 3,
+      "file": "bible/nahum.json"
+    },
+    {
+      "name": "Habacuc",
+      "slug": "habacuc",
+      "abbrevs": [
+        "Hab"
+      ],
+      "chapters": 3,
+      "file": "bible/habacuc.json"
+    },
+    {
+      "name": "Sophonias",
+      "slug": "sophonias",
+      "abbrevs": [
+        "Soph",
+        "Zeph"
+      ],
+      "chapters": 3,
+      "file": "bible/sophonias.json"
+    },
+    {
+      "name": "Aggeus",
+      "slug": "aggeus",
+      "abbrevs": [
+        "Agg",
+        "Hag"
+      ],
+      "chapters": 2,
+      "file": "bible/aggeus.json"
+    },
+    {
+      "name": "Zacharias",
+      "slug": "zacharias",
+      "abbrevs": [
+        "Zach",
+        "Zec"
+      ],
+      "chapters": 9,
+      "file": "bible/zacharias.json"
+    },
+    {
+      "name": "Malachias",
+      "slug": "malachias",
+      "abbrevs": [
+        "Mal"
+      ],
+      "chapters": 32,
+      "file": "bible/malachias.json"
+    },
+    {
+      "name": "Matthew",
+      "slug": "matthew",
+      "abbrevs": [
+        "Mt",
+        "Matt"
+      ],
+      "chapters": 27,
+      "file": "bible/matthew.json"
+    },
+    {
+      "name": "Mark",
+      "slug": "mark",
+      "abbrevs": [
+        "Mk",
+        "Mrk"
+      ],
+      "chapters": 17,
+      "file": "bible/mark.json"
+    },
+    {
+      "name": "Luke",
+      "slug": "luke",
+      "abbrevs": [
+        "Lk"
+      ],
+      "chapters": 24,
+      "file": "bible/luke.json"
+    },
+    {
+      "name": "John",
+      "slug": "john",
+      "abbrevs": [
+        "Jn",
+        "Jhn"
+      ],
+      "chapters": 21,
+      "file": "bible/john.json"
+    },
+    {
+      "name": "Acts",
+      "slug": "acts",
+      "abbrevs": [
+        "Acts",
+        "Act"
+      ],
+      "chapters": 28,
+      "file": "bible/acts.json"
+    },
+    {
+      "name": "Romans",
+      "slug": "romans",
+      "abbrevs": [
+        "Rom"
+      ],
+      "chapters": 16,
+      "file": "bible/romans.json"
+    },
+    {
+      "name": "1 Corinthians",
+      "slug": "1-corinthians",
+      "abbrevs": [
+        "1 Cor"
+      ],
+      "chapters": 16,
+      "file": "bible/1-corinthians.json"
+    },
+    {
+      "name": "2 Corinthians",
+      "slug": "2-corinthians",
+      "abbrevs": [
+        "2 Cor"
+      ],
+      "chapters": 14,
+      "file": "bible/2-corinthians.json"
+    },
+    {
+      "name": "Galatians",
+      "slug": "galatians",
+      "abbrevs": [
+        "Gal"
+      ],
+      "chapters": 7,
+      "file": "bible/galatians.json"
+    },
+    {
+      "name": "Ephesians",
+      "slug": "ephesians",
+      "abbrevs": [
+        "Eph"
+      ],
+      "chapters": 6,
+      "file": "bible/ephesians.json"
+    },
+    {
+      "name": "Philippians",
+      "slug": "philippians",
+      "abbrevs": [
+        "Phil"
+      ],
+      "chapters": 5,
+      "file": "bible/philippians.json"
+    },
+    {
+      "name": "Colossians",
+      "slug": "colossians",
+      "abbrevs": [
+        "Col"
+      ],
+      "chapters": 4,
+      "file": "bible/colossians.json"
+    },
+    {
+      "name": "1 Thessalonians",
+      "slug": "1-thessalonians",
+      "abbrevs": [
+        "1 Thess",
+        "1 Thes"
+      ],
+      "chapters": 5,
+      "file": "bible/1-thessalonians.json"
+    },
+    {
+      "name": "2 Thessalonians",
+      "slug": "2-thessalonians",
+      "abbrevs": [
+        "2 Thess",
+        "2 Thes"
+      ],
+      "chapters": 4,
+      "file": "bible/2-thessalonians.json"
+    },
+    {
+      "name": "1 Timothy",
+      "slug": "1-timothy",
+      "abbrevs": [
+        "1 Tim"
+      ],
+      "chapters": 6,
+      "file": "bible/1-timothy.json"
+    },
+    {
+      "name": "2 Timothy",
+      "slug": "2-timothy",
+      "abbrevs": [
+        "2 Tim"
+      ],
+      "chapters": 5,
+      "file": "bible/2-timothy.json"
+    },
+    {
+      "name": "Titus",
+      "slug": "titus",
+      "abbrevs": [
+        "Tit"
+      ],
+      "chapters": 4,
+      "file": "bible/titus.json"
+    },
+    {
+      "name": "Philemon",
+      "slug": "philemon",
+      "abbrevs": [
+        "Phlm",
+        "Philem"
+      ],
+      "chapters": 2,
+      "file": "bible/philemon.json"
+    },
+    {
+      "name": "Hebrews",
+      "slug": "hebrews",
+      "abbrevs": [
+        "Heb"
+      ],
+      "chapters": 13,
+      "file": "bible/hebrews.json"
+    },
+    {
+      "name": "James",
+      "slug": "james",
+      "abbrevs": [
+        "Jas",
+        "Jam"
+      ],
+      "chapters": 5,
+      "file": "bible/james.json"
+    },
+    {
+      "name": "1 Peter",
+      "slug": "1-peter",
+      "abbrevs": [
+        "1 Pet"
+      ],
+      "chapters": 5,
+      "file": "bible/1-peter.json"
+    },
+    {
+      "name": "2 Peter",
+      "slug": "2-peter",
+      "abbrevs": [
+        "2 Pet"
+      ],
+      "chapters": 4,
+      "file": "bible/2-peter.json"
+    },
+    {
+      "name": "1 John",
+      "slug": "1-john",
+      "abbrevs": [
+        "1 Jn"
+      ],
+      "chapters": 5,
+      "file": "bible/1-john.json"
+    },
+    {
+      "name": "2 John",
+      "slug": "2-john",
+      "abbrevs": [
+        "2 Jn"
+      ],
+      "chapters": 2,
+      "file": "bible/2-john.json"
+    },
+    {
+      "name": "3 John",
+      "slug": "3-john",
+      "abbrevs": [
+        "3 Jn"
+      ],
+      "chapters": 1,
+      "file": "bible/3-john.json"
+    },
+    {
+      "name": "Jude",
+      "slug": "jude",
+      "abbrevs": [
+        "Jude",
+        "Jud"
+      ],
+      "chapters": 1,
+      "file": "bible/jude.json"
+    },
+    {
+      "name": "Apocalypse",
+      "slug": "apocalypse",
+      "abbrevs": [
+        "Apoc",
+        "Rev"
+      ],
+      "chapters": 22,
+      "file": "bible/apocalypse.json"
+    }
+  ]
+}

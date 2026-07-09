@@ -1,0 +1,1 @@
+- [Bible reader cross-ref](bible-reader.md) — Bible tab added to CategoryDetail; key architecture decisions for lazy-loading and cross-ref index timing.

@@ -1,4 +1,5 @@
 export interface Verse {
+  /** Raw reference string, may contain multiple citations, e.g. "Jn 14:16, 26" or "Gen 1:27-28 (Gn 9:1; 35:11)" */
   reference: string;
   text: string;
   isObjVerse?: boolean;
